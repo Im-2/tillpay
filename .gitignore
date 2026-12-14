@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.apk
+*.aab
+.vercel/
+.DS_Store
+TILL_PAY_BUILD.md
