@@ -3,6 +3,7 @@ import { useEffect, useState, type PropsWithChildren, type ReactNode } from 'rea
 import {
   ActivityIndicator,
   Animated,
+  Image,
   Linking,
   Pressable,
   ScrollView,
@@ -200,8 +201,18 @@ export function IconBadge({ name, color = T.blue, size = 44 }: { name: keyof typ
   )
 }
 
-/** Token avatar: a coloured circle with the symbol's first letters. We do not ship logos we do not have. */
+const TOKEN_LOGOS: Record<string, number> = {
+  SOL: require('../../../assets/tokens/sol.png'),
+  tUSDC: require('../../../assets/tokens/usdc.png'),
+  tSKR: require('../../../assets/tokens/skr.jpg'),
+  tBONK: require('../../../assets/tokens/bonk.jpg'),
+  tJUP: require('../../../assets/tokens/jup.png'),
+}
+
+/** Token avatar: the real logo for known tokens; coloured initials for anything else (such as junk tokens). */
 export function TokenAvatar({ symbol, size = 44 }: { symbol: string; size?: number }) {
+  const logo = TOKEN_LOGOS[symbol]
+  if (logo) return <Image source={logo} style={{ width: size, height: size, borderRadius: size / 2 }} />
   const initial = symbol.replace(/^t/, '').slice(0, 3).toUpperCase() || '?'
   return (
     <View
