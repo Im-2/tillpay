@@ -17,7 +17,7 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 
 | Part | Status |
 |---|---|
-| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 27 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
+| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 47 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits, weak-token refusal, the wallet sign-in session (Phantom-style and Fake-Wallet-style wallets) and the compute-budget guard |
 | Full payment flow on Solana devnet (faucet → sign-in → exchange payment → refund → direct payment) | **Tested:** `scripts/e2e-devnet.ts` sends real devnet transactions, with local keypairs in place of the wallet app |
 | Server deployed at https://tillpay-pi.vercel.app | **Live**, with Upstash Redis (free plan) for charges, quotes, receipts and locks |
 | Live CoinGecko prices | **Tested:** the e2e run and the emulator both quote with live Demo API prices |
@@ -26,7 +26,14 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 | App: typecheck and lint | Passing |
 | Real SKR price and Seeker Genesis Token check | **Tested live** against the deployed server (`/skr/market`, `/seeker/status`), read-only on mainnet |
 | NFC tap (HCE emulate + read), push, widget, speech, seller's "Received" screen, refund from the app to a second wallet | **Untested** on real phones (the emulator has no NFC; refunds are tested in the e2e run). See [TESTING.md](TESTING.md) |
-| Signed release APK (`com.tillpay.app`, arm64-v8a and x86_64) | **Built and signature-verified** (`apksigner`, v2). It installs and starts standalone on the emulator. **Known issue, unresolved:** on the emulator, owner sign-in with Fake Wallet in the release build failed with "Signature did not verify" (a debug build signed in earlier). The cause is not established (Fake Wallet's session handling or a release-only bug). Test sign-in with a real wallet before relying on the APK. Not yet run on real hardware |
+| Phantom on an Android 16 emulator (Google Play image), release APK 1.0.0, throwaway devnet wallet (Testnet Mode, Solana Devnet) | **Tested with screenshots:** connect, owner sign-in, shop setup, a $2.00 payment with SOL (Phantom's "Confirm transaction" sheet, then a Paid receipt), and an owner refund of a $1.00 tSKR sale (Phantom signs, receipt shows Refunded). The refund's buyer was a throwaway keypair that paid through the live API, not a second wallet app. The $2.00 payment's final Confirm tap was done by the owner by hand, because earlier timed attempts expired on the slow emulator |
+| Signed release APK 1.0.0 (`com.tillpay.app`, arm64-v8a and x86_64) | **Built and signature-verified** (`apksigner`, v2). Runs standalone on the emulator, including sign-in, pay and refund with Phantom. Not yet run on real hardware |
+| Release sign-in failure ("Signature did not verify") | **Fixed and covered by tests.** Cause: the app connected in one wallet session and signed in a second one that re-authorized. Fake Wallet gives a new account for each fresh authorization, so the server saw a signature from a different key, and Phantom rejects reauthorize outright. Now the challenge is fetched first and authorize + sign happen back to back in one session (same for pay and refund) |
+
+### What Phantom taught us (real wallet, real constraints)
+
+- Phantom prepends compute-budget instructions to the transaction before signing. The server now accepts that exact shape (a capped compute-unit limit and price, then our instructions unchanged) and refuses every other change.
+- Phantom needs time to open and be approved. The 30 s price lock guards the Approve press; the wallet gets a further 60 s to return the signature. A Solana transaction itself only lives about a minute, so a very slow approval expires and the app says so in words.
 
 ## Test it in 3 minutes
 
@@ -145,6 +152,16 @@ Taken on an Android 16 emulator with Fake Wallet, against the live server on dev
 | 30-second lock with the real SKR price | Sales | Settings |
 |---|---|---|
 | <img src="docs/screenshots/price-lock-skr.png" width="220"> | <img src="docs/screenshots/sales.png" width="220"> | <img src="docs/screenshots/settings.png" width="220"> |
+
+With Phantom (release build 1.0.0, emulator, throwaway devnet wallet):
+
+| Pay options with real logos | Phantom confirms the payment | Receipt (Paid) |
+|---|---|---|
+| <img src="docs/screenshots/phantom-pay-options.png" width="220"> | <img src="docs/screenshots/phantom-confirm.png" width="220"> | <img src="docs/screenshots/phantom-receipt.png" width="220"> |
+
+| Owner refund in Phantom | Refunded |
+|---|---|
+| <img src="docs/screenshots/phantom-refund-confirm.png" width="220"> | <img src="docs/screenshots/phantom-refunded.png" width="220"> |
 
 ## Limitations
 

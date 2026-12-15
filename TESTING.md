@@ -78,5 +78,6 @@ Write down anything that fails: the step number, what you saw, and a screenshot 
 - **Real SKR panel:** pay with tSKR and confirm the "Real SKR price · mainnet" panel shows (seen on the emulator).
 - **Tab bar:** Home, Sales, Charge, Pay, Settings. Check it on a phone with gesture navigation.
 
-- **Release APK sign-in:** in the emulator, the release build's "Sign in with wallet" with Fake Wallet returned "Signature did not verify" (and "auth_token not valid for signing" on a retry). A debug build signed in earlier with the same code. First thing to check on a real phone with a real wallet; if it fails there, it is a release-only bug in the sign-in path (`app/src/app/(tabs)/shop.tsx`, `server/src/auth.ts`).
-- The APK's version name is 0.0.0 (no `version` in `app.json`). Set `"version": "1.0.0"` before the dApp Store submission.
+- **Release APK sign-in (fixed, retest on a phone):** the old failure ("Signature did not verify") came from connecting in one wallet session and signing in another. Fixed: authorize + sign now happen in one session with a challenge fetched beforehand; the same for pay and refund. Confirmed with Phantom on the emulator (connect, sign-in, pay, refund, with screenshots). Still **untested** on real hardware and with the Seed Vault wallet on a Seeker.
+- **Phantom approval timing:** Phantom shows two sheets (Connect, then Confirm). Approve within about a minute; after that the transaction expires and the app says "The wallet took too long to approve".
+- **Refund with a second wallet app:** the refund was tested with a scripted buyer. With two phones, confirm the refunded amount arrives in the buyer's wallet.
