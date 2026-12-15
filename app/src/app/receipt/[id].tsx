@@ -32,7 +32,7 @@ export default function ReceiptScreen() {
     setError(null)
     try {
       const built = await api<{ refundId: string; transaction: string }>(`/receipts/${r.id}/refund`, { method: 'POST', body: {} })
-      // Connect, then re-authorize with that session's token and sign; only accept the shop owner's account.
+      // The refund transaction is already built; authorize and sign in one wallet session; only accept the shop owner's account.
       const signed = await signServerTransactionInSession(sessionRunner(wallet.connectAnd as never), wallet, r.seller, built.transaction)
       const res = await api<{ receipt: Receipt }>(`/refunds/${built.refundId}/submit`, { body: { transaction: signed } })
       setR(res.receipt)

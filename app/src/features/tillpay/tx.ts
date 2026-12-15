@@ -22,7 +22,7 @@ export function isUserCancel(e: unknown) {
   return /cancel|declin|reject|dismiss/i.test(m)
 }
 
-/** Like signServerTransaction, but connects, then re-authorizes with that token to sign, and checks the account. */
+/** Like signServerTransaction, but authorizes and signs in one wallet session and checks the account. */
 export async function signServerTransactionInSession(
   run: RunSession,
   ctx: SessionContext,

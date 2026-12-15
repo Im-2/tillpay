@@ -285,8 +285,8 @@ export function createApp(deps: Deps) {
 
   app.post('/auth/challenge', async (c) => {
     const { wallet } = await body<{ wallet?: string }>(c)
-    if (!wallet || !isAddress(wallet)) return fail(400, 'bad_wallet', 'Invalid wallet address.')
-    return c.json(await createChallenge(kv, wallet, deps.now()))
+    if (wallet !== undefined && !isAddress(wallet)) return fail(400, 'bad_wallet', 'Invalid wallet address.')
+    return c.json(await createChallenge(kv, wallet ?? null, deps.now()))
   })
 
   app.post('/auth/verify', async (c) => {

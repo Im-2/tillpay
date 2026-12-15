@@ -35,13 +35,11 @@ function SignedOut() {
     setBusy(true)
     setError(null)
     try {
-      // Two wallet sessions sharing one auth token (see wallet-session.ts).
-      const result = await signInWithWallet(sessionRunner(wallet.connectAnd as never), wallet, async (addr) => {
-        const ch = await api<{ message: string }>('/auth/challenge', { body: { wallet: addr }, auth: false })
-        return ch.message
-      })
+      // The challenge is not tied to an address, so fetch it first; then authorize and sign back to back in one wallet session.
+      const ch = await api<{ message: string }>('/auth/challenge', { body: {}, auth: false })
+      const result = await signInWithWallet(sessionRunner(wallet.connectAnd as never), wallet, ch.message)
       const res = await api<{ token: string; shop: Shop | null }>('/auth/verify', {
-        body: { wallet: result.address, message: result.message, signature: toBase64(result.payload) },
+        body: { wallet: result.address, message: ch.message, signature: toBase64(result.payload) },
         auth: false,
       })
       saveSession({ token: res.token, role: 'owner', shop: res.shop })
