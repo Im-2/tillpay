@@ -10,6 +10,7 @@ import { parsePairingCode } from '@/features/tillpay/pay-link'
 import { registerForSalePush } from '@/features/tillpay/push'
 import { clearSession, saveSession, useSession } from '@/features/tillpay/session'
 import { isUserCancel, toBase64 } from '@/features/tillpay/tx'
+import { signInInSession, type WalletSession } from '@/features/tillpay/wallet-session'
 import { useSeekerOwner } from '@/features/tillpay/skr'
 import { T } from '@/features/tillpay/theme'
 import { Button, Card, Chip, ErrorText, IconBadge, Muted, Press, Screen, StatusChip, Title } from '@/features/tillpay/ui'
@@ -33,13 +34,21 @@ function SignedOut() {
   async function signIn() {
     setBusy(true)
     setError(null)
+    let result: { address: string; message: string; payload: Uint8Array } | undefined
     try {
-      const account = wallet.account ?? (await wallet.connect())
-      const addr = (account as { address: string }).address
-      const ch = await api<{ message: string }>('/auth/challenge', { body: { wallet: addr }, auth: false })
-      const signed = await wallet.signMessages(new TextEncoder().encode(ch.message))
+      // One wallet session for connect + challenge + signature (see wallet-session.ts).
+      const signed = await wallet.connectAnd((w) =>
+        signInInSession(w as unknown as WalletSession, wallet, async (addr) => {
+          const ch = await api<{ message: string }>('/auth/challenge', { body: { wallet: addr }, auth: false })
+          return ch.message
+        }).then((r) => {
+          result = r
+        }) as never,
+      )
+      void signed
+      if (!result) throw new Error('The wallet did not sign.')
       const res = await api<{ token: string; shop: Shop | null }>('/auth/verify', {
-        body: { wallet: addr, message: ch.message, signature: toBase64(new Uint8Array(signed as Uint8Array)) },
+        body: { wallet: result.address, message: result.message, signature: toBase64(result.payload) },
         auth: false,
       })
       saveSession({ token: res.token, role: 'owner', shop: res.shop })
