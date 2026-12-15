@@ -1,0 +1,280 @@
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..61587cb
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+@@ -0,0 +1,19 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.nfckit" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++    <uses-permission android:name="android.permission.NFC" />
++
++    <!--
++    required="false" on purpose: with true, Google Play hides the app from every
++    device without an NFC controller. Most apps use NFC as one feature among
++    many and should stay installable. An app that genuinely cannot work without
++    it sets requireNfcHardware in the config plugin, which overrides this.
++    -->
++    <uses-feature
++        android:name="android.hardware.nfc"
++        android:required="false" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json b/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+new file mode 100644
+index 0000000..a0b3e6e
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+@@ -0,0 +1,18 @@
++{
++  "version": 3,
++  "artifactType": {
++    "type": "AAPT_FRIENDLY_MERGED_MANIFESTS",
++    "kind": "Directory"
++  },
++  "applicationId": "com.nfckit",
++  "variantName": "debug",
++  "elements": [
++    {
++      "type": "SINGLE",
++      "filters": [],
++      "attributes": [],
++      "outputFile": "AndroidManifest.xml"
++    }
++  ],
++  "elementType": "File"
++}
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties b/node_modules/react-native-nfc-kit/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+new file mode 100644
+index 0000000..b4c821b
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+@@ -0,0 +1,7 @@
++aarFormatVersion=1.0
++aarMetadataVersion=1.0
++minCompileSdk=37
++minCompileMinorSdk=0
++minCompileSdkExtension=0
++minAndroidGradlePluginVersion=1.0.0
++coreLibraryDesugaringEnabled=false
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+new file mode 100644
+index 0000000..b129648
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+@@ -0,0 +1,9 @@
++com.nfckit.react-native-nfc-kit-pngs-0 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\generated\res\pngs\debug
++com.nfckit.react-native-nfc-kit-updated_navigation_xml-1 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\generated\updated_navigation_xml\debug
++com.nfckit.react-native-nfc-kit-mergeDebugResources-2 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
++com.nfckit.react-native-nfc-kit-mergeDebugResources-3 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
++com.nfckit.react-native-nfc-kit-debug-4 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\intermediates\merged_res\debug\mergeDebugResources
++com.nfckit.react-native-nfc-kit-debug-5 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\build\intermediates\packaged_res\debug\packageDebugResources
++com.nfckit.react-native-nfc-kit-debug-6 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\res
++com.nfckit.react-native-nfc-kit-main-7 C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\res
++gradleHome-0 C:\Users\hp\.gradle
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json b/node_modules/react-native-nfc-kit/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
+new file mode 100644
+index 0000000..abaad98
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+new file mode 100644
+index 0000000..77dcf37
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Tue Dec 15 02:25:55 WAT 2026
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+new file mode 100644
+index 0000000..6397d3c
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugAssets/merger.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+new file mode 100644
+index 0000000..a5ad61b
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\assets"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\assets"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+new file mode 100644
+index 0000000..e3d6943
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\jniLibs"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\jniLibs"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+new file mode 100644
+index 0000000..881947e
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+@@ -0,0 +1,26 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++3    package="com.nfckit" >
++4
++5    <uses-sdk android:minSdkVersion="24" />
++5-->INJECTED
++5-->INJECTED
++6
++7    <uses-permission android:name="android.permission.NFC" />
++7-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:2:3-60
++7-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:2:20-57
++8
++9    <!--
++10    required="false" on purpose: with true, Google Play hides the app from every
++11    device without an NFC controller. Most apps use NFC as one feature among
++12    many and should stay installable. An app that genuinely cannot work without
++13    it sets requireNfcHardware in the config plugin, which overrides this.
++14    -->
++15    <uses-feature
++15-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:3-80
++16        android:name="android.hardware.nfc"
++16-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:17-52
++17        android:required="false" />
++17-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:53-77
++18
++19</manifest>
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+new file mode 100644
+index 0000000..61587cb
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+@@ -0,0 +1,19 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.nfckit" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++    <uses-permission android:name="android.permission.NFC" />
++
++    <!--
++    required="false" on purpose: with true, Google Play hides the app from every
++    device without an NFC controller. Most apps use NFC as one feature among
++    many and should stay installable. An app that genuinely cannot work without
++    it sets requireNfcHardware in the config plugin, which overrides this.
++    -->
++    <uses-feature
++        android:name="android.hardware.nfc"
++        android:required="false" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json b/node_modules/react-native-nfc-kit/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+new file mode 100644
+index 0000000..0637a08
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+@@ -0,0 +1 @@
++[]
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+new file mode 100644
+index 0000000..08f4ebe
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+@@ -0,0 +1 @@
++0 Warning/Error
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+new file mode 100644
+index 0000000..2efbe77
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+@@ -0,0 +1 @@
++com.nfckit
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt
+new file mode 100644
+index 0000000..e3f171f
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt
+@@ -0,0 +1,12 @@
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\NfcKitHostApduService.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\ReaderMode.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\TagLostWatcher.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\background\ForegroundDispatch.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\tech\TechAdapter.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\HceBridge.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\NfcKitModule.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\TagHandle.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\PollingFrames.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\background\IntentTags.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\Hex.kt
++C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\NfcException.kt
+\ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/react-native-nfc-kit/android/build/outputs/logs/manifest-merger-debug-report.txt
+new file mode 100644
+index 0000000..554ec7c
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/outputs/logs/manifest-merger-debug-report.txt
+@@ -0,0 +1,26 @@
++-- Merging decision tree log ---
++manifest
++ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:1:1-11:12
++INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:1:1-11:12
++	package
++		INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
++	xmlns:android
++		ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:1:11-69
++uses-permission#android.permission.NFC
++ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:2:3-60
++	android:name
++		ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:2:20-57
++uses-feature#android.hardware.nfc
++ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:3-80
++	android:required
++		ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:53-77
++	android:name
++		ADDED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:17-52
++uses-sdk
++INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
++INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
+diff --git a/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt b/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt
+index 61484f3..ea586a4 100644
+--- a/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt
++++ b/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt
+@@ -161,5 +161,5 @@ internal class NfcKitReaderCallback(
+    * the poller reports removal as it does everywhere else — which is why the
+    * poller keeps running rather than being switched off on new platforms.
+    */
+-  fun onTagLost(tag: Tag) = lost(tag)
++  override fun onTagLost(tag: Tag) = lost(tag)
+ }
