@@ -1,3 +1,4 @@
+import { isBuiltMessageWithComputeBudget } from './tx-guard.js'
 import { aboutPage, privacyPage, termsPage } from './legal.js'
 import { Hono, type Context } from 'hono'
 import {
@@ -258,7 +259,8 @@ export function createApp(deps: Deps) {
       return fail(400, 'bad_tx', 'Could not decode the transaction.')
     }
     // Never sign anything other than exactly what we built.
-    if (!bytesEqual(new Uint8Array(tx.messageBytes), fromB64(opts.messageBytesB64))) {
+    const builtBytes = fromB64(opts.messageBytesB64)
+    if (!bytesEqual(new Uint8Array(tx.messageBytes), builtBytes) && !isBuiltMessageWithComputeBudget(new Uint8Array(tx.messageBytes), builtBytes)) {
       return fail(400, 'tampered', 'The transaction was changed after it was built. Refused.')
     }
     if (!(await hasValidSignature(tx, opts.signer))) {
