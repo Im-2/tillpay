@@ -86,13 +86,24 @@ describe('payment', () => {
     expect(s.chain.sent).toHaveLength(0)
   })
 
-  it('rejects an expired quote (30-second price lock)', async () => {
+  it('accepts a signature that arrives within the wallet grace after the 30 s lock (Phantom needs time to open)', async () => {
     const { token } = await s.ownerWithShop('tUSDC')
     const chargeId = await chargeFor(s, token)
     const buyer = await generateKeyPairSigner()
     const q = await quote(s, chargeId, buyer)
     const signed = await s.signQuote(buyer, q.json.transaction)
-    s.advance(31_000)
+    s.advance(45_000)
+    const sub = await s.call('POST', `/quotes/${q.json.quoteId}/submit`, { body: { transaction: signed } })
+    expect(sub.status).toBe(200)
+  })
+
+  it('rejects a quote signed after the lock plus the wallet grace', async () => {
+    const { token } = await s.ownerWithShop('tUSDC')
+    const chargeId = await chargeFor(s, token)
+    const buyer = await generateKeyPairSigner()
+    const q = await quote(s, chargeId, buyer)
+    const signed = await s.signQuote(buyer, q.json.transaction)
+    s.advance(91_000)
     const sub = await s.call('POST', `/quotes/${q.json.quoteId}/submit`, { body: { transaction: signed } })
     expect(sub.status).toBe(410)
     expect(sub.json.error).toBe('quote_expired')

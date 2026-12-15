@@ -50,6 +50,8 @@ import { payPageHtml } from './pay-page.js'
 export const LIMITS = {
   /** How long a buyer has to sign once they see the price. */
   QUOTE_TTL_SECONDS: 30,
+  /** After Approve, the wallet needs time to open and be approved. The 30 s lock guards the Approve press; the signature may arrive this long after. */
+  SIGN_GRACE_SECONDS: 60,
   /** How long an unpaid charge stays open. */
   CHARGE_TTL_SECONDS: 15 * 60,
   /** Devnet treasury protection: the largest sale we will settle. */
@@ -612,7 +614,7 @@ export function createApp(deps: Deps) {
   app.post('/quotes/:id/submit', async (c) => {
     const quote = await kv.get<Quote>(`quote:${c.req.param('id')}`)
     if (!quote) return fail(410, 'quote_expired', 'This price has expired. Get a new one.')
-    if (deps.now() > quote.expiresAt) return fail(410, 'quote_expired', 'The 30-second price lock ran out. Get a new price.')
+    if (deps.now() > quote.expiresAt + LIMITS.SIGN_GRACE_SECONDS * 1000) return fail(410, 'quote_expired', 'The price lock ran out before the wallet signed. Get a new price.')
     const b = await body<{ transaction?: string }>(c)
     const signed = await verifyAndCosign({ signedB64: b.transaction, messageBytesB64: quote.messageBytes, signer: quote.buyer })
 
