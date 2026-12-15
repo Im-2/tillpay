@@ -35,7 +35,7 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 4. **Charge:** type `2.50` → **Charge**. The screen shows a QR code and, on NFC phones, "Ready to tap".
 5. **Buyer, one device:** tap **Copy payment link** under the QR. Go to **Pay** → **Paste** → **Open**. With two phones, tap them back to back or scan the QR.
 6. Connect your wallet → **Get test money** (devnet SOL plus test tokens).
-7. Pick any token. You have a 30-second price lock. Tap **Pay** and approve in the wallet.
+7. Pick any token. On one device you pay from the shop's own wallet, so pick a token the shop does not receive (for example tBONK when the shop receives tUSDC); it goes through the exchange. You have a 30-second price lock. Tap **Pay** and approve in the wallet.
 8. The seller's screen turns green and says "Two dollars fifty received".
 
 ## How Coingecko API is used

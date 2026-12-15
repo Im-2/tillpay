@@ -490,6 +490,10 @@ export function createApp(deps: Deps) {
         }
         const shield = await shieldFor(t, priceUsd, usd)
         const required = priceUsd ? usdToBaseUnitsCeil(usd, priceUsd, t.decimals) : null
+        const selfDirect = buyer === ch.seller && (ch.payout === 'keep' || ch.payout === t.symbol)
+        if (selfDirect && shield.accepted) {
+          Object.assign(shield, { accepted: false, reason: 'You own this shop. Pick a token the shop does not receive, so it goes through the exchange.' })
+        }
         return {
           symbol: t.symbol,
           name: t.name,
@@ -515,10 +519,15 @@ export function createApp(deps: Deps) {
     const ch = await loadCharge(String(b.chargeId ?? ''))
     if (!chargeIsOpen(ch)) return fail(410, 'charge_closed', 'This payment request is no longer open.')
     if (!b.buyer || !isAddress(b.buyer)) return fail(400, 'bad_wallet', 'Invalid buyer wallet.')
-    if (b.buyer === ch.seller) return fail(400, 'self_pay', 'The buyer and the seller are the same wallet.')
     const inToken = getToken(String(b.token ?? ''))
     if (!inToken) return fail(400, 'bad_token', 'Unknown token.')
     const direct = ch.payout === 'keep' || ch.payout === inToken.symbol
+    // Paying your own shop (one-device testing) works through the exchange, where the
+    // seller really receives the payout token. A direct transfer to yourself changes no
+    // balance and could never be verified, so that case is refused with a way forward.
+    if (b.buyer === ch.seller && direct) {
+      return fail(400, 'self_pay', 'This wallet owns the shop. Pay with a different token than the shop receives, or use another wallet.')
+    }
     const payoutToken = direct ? inToken : getToken(ch.payout)
     if (!payoutToken) return fail(500, 'payout_unavailable', 'The shop payout token is not set up.')
 

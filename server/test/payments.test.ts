@@ -153,6 +153,28 @@ describe('payment', () => {
     expect(confirmed!.deltas.find((d) => d.owner === owner.address)!.delta > 0n).toBe(true)
   })
 
+  it('lets the shop owner pay their own charge through the exchange (one-device testing)', async () => {
+    const { token, owner } = await s.ownerWithShop('tUSDC')
+    const chargeId = await chargeFor(s, token)
+    const q = await quote(s, chargeId, owner, 'tBONK')
+    expect(q.status).toBe(200)
+    const sub = await s.call('POST', `/quotes/${q.json.quoteId}/submit`, { body: { transaction: await s.signQuote(owner, q.json.transaction) } })
+    expect(sub.status).toBe(200)
+    expect(sub.json.receipt.received.symbol).toBe('tUSDC')
+  })
+
+  it('refuses a self-payment that would be a direct transfer to the same wallet', async () => {
+    const { token, owner } = await s.ownerWithShop('tUSDC')
+    const chargeId = await chargeFor(s, token)
+    const same = await quote(s, chargeId, owner, 'tUSDC')
+    expect(same.status).toBe(400)
+    expect(same.json.error).toBe('self_pay')
+    const keepShop = await s.ownerWithShop('keep')
+    const keepCharge = await chargeFor(s, keepShop.token)
+    const keep = await quote(s, keepCharge, keepShop.owner, 'tJUP')
+    expect(keep.json.error).toBe('self_pay')
+  })
+
   it('converts the fiat amount using the CoinGecko rate', async () => {
     const { token } = await s.ownerWithShop('tUSDC', 'INR')
     const chargeId = await chargeFor(s, token, '920')
