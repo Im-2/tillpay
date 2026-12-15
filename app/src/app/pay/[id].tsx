@@ -7,7 +7,8 @@ import { ActivityIndicator, StyleSheet, Text, View } from 'react-native'
 import Svg, { Circle } from 'react-native-svg'
 
 import { api, ApiError, type ChargeStatus, type QuoteResponse, type TokenOption } from '@/features/tillpay/api'
-import { isUserCancel, signServerTransaction } from '@/features/tillpay/tx'
+import { isUserCancel, signServerTransactionInSession } from '@/features/tillpay/tx'
+import { sessionRunner } from '@/features/tillpay/wallet-session'
 import { useSeekerOwner, useSkrMarket } from '@/features/tillpay/skr'
 import { T } from '@/features/tillpay/theme'
 import {
@@ -96,7 +97,8 @@ export default function PayCharge() {
     setPaying(true)
     setError(null)
     try {
-      const signed = await signServerTransaction(wallet.signTransactions, quote.transaction)
+      if (!buyer) throw new Error('Connect your wallet first.')
+      const signed = await signServerTransactionInSession(sessionRunner(wallet.connectAnd as never), wallet, buyer, quote.transaction)
       await api(`/quotes/${quote.quoteId}/submit`, { body: { transaction: signed }, auth: false })
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
       setDone(true)
