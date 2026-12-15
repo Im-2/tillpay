@@ -13,3 +13,4 @@ build-*.log
 .secrets/
 *service-account*.json
 google-services.json
+*.log
