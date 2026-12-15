@@ -25,22 +25,22 @@ export function SalesWidget({ stats }: { stats: Stats | null }) {
       style={{
         height: 'match_parent',
         width: 'match_parent',
-        backgroundColor: '#0A0F0B',
+        backgroundColor: '#FFFFFF',
         borderRadius: 24,
         padding: 16,
         flexDirection: 'column',
         justifyContent: 'space-between',
       }}
     >
-      <TextWidget text={stats ? `${stats.shopName} · today` : 'Till Pay · today'} style={{ fontSize: 14, color: '#93A096' }} maxLines={1} truncate="END" />
+      <TextWidget text={stats ? `${stats.shopName} · today` : 'Till Pay · today'} style={{ fontSize: 14, color: '#8A8A93' }} maxLines={1} truncate="END" />
       <TextWidget
         text={`${sym}${total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}
-        style={{ fontSize: 34, fontWeight: '900', color: '#2EE66B' }}
+        style={{ fontSize: 34, fontWeight: '900', color: '#0B0B0F' }}
         maxLines={1}
       />
       <TextWidget
         text={stats ? `${count} ${count === 1 ? 'sale' : 'sales'}` : 'Open Till Pay to sign in'}
-        style={{ fontSize: 15, color: '#F4F7F2' }}
+        style={{ fontSize: 15, color: '#8A8A93' }}
       />
     </FlexWidget>
   )

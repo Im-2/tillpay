@@ -1,9 +1,8 @@
-import Ionicons from '@expo/vector-icons/Ionicons'
 import { CameraView, useCameraPermissions } from 'expo-camera'
 import { router, useFocusEffect } from 'expo-router'
 import { useMobileWallet } from '@wallet-ui/react-native-kit'
 import { useCallback, useEffect, useState } from 'react'
-import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native'
+import { StyleSheet, Text, TextInput, View } from 'react-native'
 import QRCode from 'react-native-qrcode-svg'
 
 import { api, ApiError, PAYOUT_LABEL, type Fiat, type Payout, type Shop } from '@/features/tillpay/api'
@@ -11,7 +10,9 @@ import { parsePairingCode } from '@/features/tillpay/pay-link'
 import { registerForSalePush } from '@/features/tillpay/push'
 import { clearSession, saveSession, useSession } from '@/features/tillpay/session'
 import { isUserCancel, toBase64 } from '@/features/tillpay/tx'
-import { Button, C, Card, Chip, ErrorText, Muted, Screen, Title } from '@/features/tillpay/ui'
+import { useSeekerOwner } from '@/features/tillpay/skr'
+import { T } from '@/features/tillpay/theme'
+import { Button, Card, Chip, ErrorText, IconBadge, Muted, Press, Screen, StatusChip, Title } from '@/features/tillpay/ui'
 
 const CURRENCIES: Fiat[] = ['USD', 'EUR', 'GBP', 'INR', 'NGN']
 const PAYOUTS: Payout[] = ['tUSDC', 'SOL', 'tSKR', 'keep']
@@ -52,14 +53,16 @@ function SignedOut() {
   if (joining) return <JoinShop onCancel={() => setJoining(false)} />
 
   return (
-    <Screen>
-      <Title>Your shop</Title>
+    <Screen tabs>
+      <Title>Settings</Title>
       <Card>
+        <IconBadge name="wallet" />
         <Text style={st.cardTitle}>I own a shop</Text>
         <Muted>Sign in with your wallet. Sales are paid to this wallet, and only it can refund.</Muted>
         <Button label="Sign in with wallet" onPress={() => void signIn()} loading={busy} />
       </Card>
-      <Card>
+      <Card delay={80}>
+        <IconBadge name="people" color={T.purple} />
         <Text style={st.cardTitle}>I work at a shop</Text>
         <Muted>Scan the pairing code on the owner’s phone. You can take payments; the money goes to the owner.</Muted>
         <Button label="Join as staff" kind="secondary" onPress={() => setJoining(true)} />
@@ -82,6 +85,8 @@ function OwnerView() {
   const [pairing, setPairing] = useState<{ link: string; expiresAt: number } | null>(null)
   const [devices, setDevices] = useState<{ id: string; name: string }[]>([])
   const [push, setPush] = useState<string | null>(null)
+  const [faucet, setFaucet] = useState<{ busy: boolean; msg: string | null }>({ busy: false, msg: null })
+  const seeker = useSeekerOwner(shop?.ownerWallet ?? wallet.account?.address)
 
   const refreshDevices = useCallback(async () => {
     if (!shop) return
@@ -123,13 +128,19 @@ function OwnerView() {
   }
 
   return (
-    <Screen>
-      <Title>{shop ? shop.name : 'Set up your shop'}</Title>
-      <Muted>Owner wallet {shortAddr(shop?.ownerWallet ?? wallet.account?.address ?? '')}</Muted>
+    <Screen tabs>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+        <IconBadge name="storefront" size={52} />
+        <View style={{ flex: 1, gap: 4 }}>
+          <Title>{shop ? shop.name : 'Set up your shop'}</Title>
+          <Muted>Owner wallet {shortAddr(shop?.ownerWallet ?? wallet.account?.address ?? '')}</Muted>
+          {seeker === 'yes' && <StatusChip tone="info" icon="phone-portrait" label="Seeker owner" />}
+        </View>
+      </View>
 
       <Card>
         <Text style={st.label}>Shop name</Text>
-        <TextInput value={name} onChangeText={setName} placeholder="Corner Shop" placeholderTextColor={C.muted} style={st.input} maxLength={40} />
+        <TextInput value={name} onChangeText={setName} placeholder="Corner Shop" placeholderTextColor={T.sub} style={st.input} maxLength={40} />
         <Text style={st.label}>Prices in</Text>
         <View style={st.chips}>
           {CURRENCIES.map((c) => (
@@ -148,7 +159,7 @@ function OwnerView() {
             : `Whatever the buyer pays with, you get ${PAYOUT_LABEL[payout]}. On devnet the Till Pay treasury stands in for a swap.`}
         </Muted>
         <Button label={shop ? 'Save' : 'Create shop'} onPress={() => void save()} loading={saving} disabled={!name.trim()} />
-        {msg && <Text style={{ color: C.green, fontSize: 15 }}>{msg}</Text>}
+        {msg && <StatusChip tone="good" icon="checkmark" label={msg} />}
         <ErrorText>{error}</ErrorText>
       </Card>
 
@@ -158,23 +169,24 @@ function OwnerView() {
           <Muted>Staff take payments on their own phone. The money always goes to your wallet, and staff cannot refund.</Muted>
           {devices.map((d) => (
             <View key={d.id} style={st.deviceRow}>
-              <Ionicons name="phone-portrait-outline" size={20} color={C.fg} />
+              <IconBadge name="person" color={T.purple} size={40} />
               <Text style={st.deviceName}>{d.name}</Text>
-              <Pressable
-                hitSlop={8}
+              <Press
+                label={`Remove ${d.name}`}
                 onPress={async () => {
                   await api(`/devices/${d.id}`, { method: 'DELETE' }).catch(() => undefined)
                   void refreshDevices()
                 }}
+                innerStyle={st.removePill}
               >
-                <Text style={{ color: C.red, fontWeight: '700' }}>Remove</Text>
-              </Pressable>
+                <Text style={{ color: T.red, fontWeight: '700' }}>Remove</Text>
+              </Press>
             </View>
           ))}
           {pairing ? (
             <View style={{ alignItems: 'center', gap: 10 }}>
-              <View style={{ backgroundColor: '#fff', padding: 14, borderRadius: 18 }}>
-                <QRCode value={pairing.link} size={200} />
+              <View style={{ backgroundColor: '#fff', padding: 10, borderRadius: 20 }}>
+                <QRCode value={pairing.link} size={190} color="#0B0B0F" />
               </View>
               <Muted style={{ textAlign: 'center' }}>On the staff phone: Shop → Join as staff → scan. Works once, for 10 minutes.</Muted>
               <Button label="Done" kind="secondary" onPress={() => { setPairing(null); void refreshDevices() }} style={{ alignSelf: 'stretch' }} />
@@ -192,6 +204,30 @@ function OwnerView() {
               }}
             />
           )}
+        </Card>
+      )}
+
+      {shop && (
+        <Card>
+          <IconBadge name="gift" color={T.purple} />
+          <Text style={st.cardTitle}>Test money</Text>
+          <Muted>Free devnet SOL and test tokens for the connected wallet, so you can try a payment.</Muted>
+          <Button
+            label="Get test money"
+            kind="secondary"
+            loading={faucet.busy}
+            onPress={async () => {
+              const addr = wallet.account?.address ?? shop.ownerWallet
+              setFaucet({ busy: true, msg: null })
+              try {
+                await api('/faucet', { body: { wallet: addr }, auth: false })
+                setFaucet({ busy: false, msg: 'Test money sent.' })
+              } catch (e) {
+                setFaucet({ busy: false, msg: e instanceof ApiError ? e.message : 'Could not send test money.' })
+              }
+            }}
+          />
+          {faucet.msg && <Muted>{faucet.msg}</Muted>}
         </Card>
       )}
 
@@ -231,7 +267,7 @@ function OwnerView() {
 function AttendantView() {
   const session = useSession()
   return (
-    <Screen>
+    <Screen tabs>
       <Title>{session.shop?.name}</Title>
       <Card>
         <Text style={st.cardTitle}>Staff phone</Text>
@@ -239,7 +275,7 @@ function AttendantView() {
           This phone takes payments for {session.shop?.name} as “{session.deviceName}”. Every sale is paid to the owner’s wallet. Only the owner can refund.
         </Muted>
       </Card>
-      <Button label="Take a payment" onPress={() => router.push('/')} />
+      <Button label="Take a payment" onPress={() => router.push('/sell')} />
       <Button label="Leave this shop" kind="ghost" onPress={() => clearSession()} />
     </Screen>
   )
@@ -264,7 +300,7 @@ export function JoinShop({ onCancel, initialCode }: { onCancel?: () => void; ini
         auth: false,
       })
       saveSession({ token: res.token, role: 'attendant', shop: res.shop, deviceName: res.device.name })
-      router.replace('/')
+      router.replace('/sell')
     } catch (e) {
       setError(e instanceof ApiError ? e.message : 'Could not join.')
     } finally {
@@ -297,9 +333,9 @@ export function JoinShop({ onCancel, initialCode }: { onCancel?: () => void; ini
       <Title>Join a shop</Title>
       <Card>
         <Text style={st.label}>Your name (shown to the owner)</Text>
-        <TextInput value={name} onChangeText={setName} placeholder="Till 2" placeholderTextColor={C.muted} style={st.input} maxLength={30} />
+        <TextInput value={name} onChangeText={setName} placeholder="Till 2" placeholderTextColor={T.sub} style={st.input} maxLength={30} />
         <Text style={st.label}>Pairing code</Text>
-        <TextInput value={code} onChangeText={setCode} placeholder="Scan or paste" placeholderTextColor={C.muted} autoCapitalize="none" style={st.input} />
+        <TextInput value={code} onChangeText={setCode} placeholder="Scan or paste" placeholderTextColor={T.sub} autoCapitalize="none" style={st.input} />
         <Button
           label="Scan pairing QR"
           kind="secondary"
@@ -319,10 +355,11 @@ export function JoinShop({ onCancel, initialCode }: { onCancel?: () => void; ini
 const shortAddr = (a: string) => (a ? `${a.slice(0, 4)}…${a.slice(-4)}` : '')
 
 const st = StyleSheet.create({
-  cardTitle: { color: C.fg, fontSize: 20, fontWeight: '800' },
-  label: { color: C.muted, fontSize: 14, fontWeight: '700', marginTop: 4 },
-  input: { backgroundColor: C.bg, color: C.fg, borderRadius: 14, padding: 14, fontSize: 17, borderWidth: 1, borderColor: C.line },
+  cardTitle: { color: T.ink, fontSize: 19, fontWeight: '800' },
+  label: { color: T.subText, fontSize: 13, fontWeight: '600', marginTop: 4 },
+  input: { backgroundColor: T.bg, color: T.ink, borderRadius: T.radius.md, paddingHorizontal: 16, minHeight: 52, fontSize: 16 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  deviceRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, borderTopWidth: 1, borderTopColor: C.line },
-  deviceName: { color: C.fg, fontSize: 17, fontWeight: '600', flex: 1 },
+  deviceRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
+  deviceName: { color: T.ink, fontSize: 16, fontWeight: '600', flex: 1 },
+  removePill: { minHeight: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: T.redTint, alignItems: 'center', justifyContent: 'center' },
 })

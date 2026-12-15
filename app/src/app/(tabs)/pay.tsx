@@ -7,7 +7,8 @@ import { StyleSheet, Text, TextInput, View } from 'react-native'
 
 import { describeNfcError, nfcState, openNfcSettings, readOneUri, type NfcState } from '@/features/tillpay/nfc'
 import { parseChargeId } from '@/features/tillpay/pay-link'
-import { Button, C, Card, ErrorText, Muted, Screen, Title } from '@/features/tillpay/ui'
+import { T } from '@/features/tillpay/theme'
+import { Button, Card, ErrorText, IconBadge, Muted, Screen, StatusChip, Title } from '@/features/tillpay/ui'
 
 export default function PayTab() {
   const [nfc, setNfc] = useState<NfcState | null>(null)
@@ -73,10 +74,10 @@ export default function PayTab() {
   }
 
   return (
-    <Screen>
+    <Screen tabs>
       <Title>Pay</Title>
-      <Card style={{ alignItems: 'center', paddingVertical: 28 }}>
-        <Ionicons name="phone-portrait-outline" size={56} color={nfc?.kind === 'ready' ? C.green : C.muted} />
+      <Card style={{ alignItems: 'center', paddingVertical: 28, gap: 12 }}>
+        <IconBadge name="phone-portrait" size={64} color={nfc?.kind === 'ready' ? T.blue : T.sub} />
         {nfc?.kind === 'ready' && <Text style={st.big}>Hold your phone to the seller’s phone</Text>}
         {nfc?.kind === 'disabled' && (
           <>
@@ -85,13 +86,14 @@ export default function PayTab() {
           </>
         )}
         {nfc?.kind === 'unsupported' && <Text style={st.big}>This phone has no NFC. Scan the QR code instead.</Text>}
+        {nfc === null && <Muted>Checking NFC…</Muted>}
+        {nfc?.kind === 'ready' && <StatusChip tone="good" icon="radio" label="Listening for a tap" />}
         <ErrorText>{nfcError}</ErrorText>
       </Card>
 
       <Button
         label="Scan QR code"
-        kind="secondary"
-        icon={<Ionicons name="qr-code-outline" size={22} color={C.fg} />}
+        icon={<Ionicons name="qr-code-outline" size={22} color="#FFFFFF" />}
         onPress={async () => {
           handled.current = false
           if (!permission?.granted) {
@@ -102,7 +104,7 @@ export default function PayTab() {
         }}
       />
 
-      <Card>
+      <Card delay={80}>
         <Muted>Or paste a payment link</Muted>
         <TextInput
           value={link}
@@ -111,18 +113,13 @@ export default function PayTab() {
             setLinkError(null)
           }}
           placeholder="https://…/pay/…"
-          placeholderTextColor={C.muted}
+          placeholderTextColor={T.sub}
           autoCapitalize="none"
           autoCorrect={false}
           style={st.input}
         />
         <View style={{ flexDirection: 'row', gap: 10 }}>
-          <Button
-            label="Paste"
-            kind="secondary"
-            style={{ flex: 1 }}
-            onPress={async () => setLink((await Clipboard.getStringAsync()).trim())}
-          />
+          <Button label="Paste" kind="secondary" style={{ flex: 1 }} onPress={async () => setLink((await Clipboard.getStringAsync()).trim())} />
           <Button
             label="Open"
             style={{ flex: 1 }}
@@ -140,8 +137,8 @@ export default function PayTab() {
 }
 
 const st = StyleSheet.create({
-  big: { color: C.fg, fontSize: 22, fontWeight: '800', textAlign: 'center', marginTop: 8 },
-  input: { backgroundColor: C.bg, color: C.fg, borderRadius: 14, padding: 14, fontSize: 16, borderWidth: 1, borderColor: C.line },
+  big: { color: T.ink, fontSize: 21, fontWeight: '800', textAlign: 'center' },
+  input: { backgroundColor: T.bg, color: T.ink, borderRadius: T.radius.md, paddingHorizontal: 16, minHeight: 52, fontSize: 16 },
   scanOverlay: { position: 'absolute', left: 20, right: 20, bottom: 40, gap: 12 },
   scanText: { color: '#fff', fontSize: 18, fontWeight: '700', textAlign: 'center', textShadowColor: '#000', textShadowRadius: 6 },
 })

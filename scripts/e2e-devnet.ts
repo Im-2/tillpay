@@ -28,6 +28,7 @@ import { createApp } from '../server/src/create-app.js'
 import { createCoinGecko, type PriceSource } from '../server/src/coingecko.js'
 import { createRpcChain, loadTreasury } from '../server/src/solana.js'
 import { createMemoryKv } from '../server/src/store.js'
+import { createSeekerChecker } from '../server/src/seeker.js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const env = Object.fromEntries(
@@ -93,6 +94,7 @@ async function main() {
     prices,
     treasury: () => loadTreasury(treasurySecret),
     push: async () => undefined,
+    seeker: createSeekerChecker('https://api.mainnet-beta.solana.com'),
     baseUrl: 'https://tillpay-pi.vercel.app',
     now: Date.now,
   })

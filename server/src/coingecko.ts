@@ -57,15 +57,46 @@ export function createCoinGecko(opts: { apiKey: string; kv: Kv; fetchImpl?: type
         else missing.push(m)
       }
       if (missing.length) {
-        const json = await call<{ data: { attributes: { token_prices: Record<string, string | null> } } }>(
-          `/onchain/simple/networks/solana/token_price/${missing.join(',')}`,
-        )
-        const prices = json.data?.attributes?.token_prices ?? {}
+        type PriceJson = { data: { attributes: { token_prices: Record<string, string | null> } } }
+        const fetchPrices = async (list: string[]) => {
+          const json = await call<PriceJson>(`/onchain/simple/networks/solana/token_price/${list.join(',')}`)
+          return json.data?.attributes?.token_prices ?? {}
+        }
+        const parse = (raw: string | null | undefined) => {
+          const p = raw == null ? null : Number(raw)
+          return p !== null && Number.isFinite(p) && p > 0 ? p : null
+        }
+        const prices = await fetchPrices(missing)
+        // CoinGecko sometimes omits a token from a batch for a moment. Ask once more
+        // for just those before telling the buyer there is no price.
+        let gaps = missing.filter((m) => parse(prices[m]) === null)
+        if (gaps.length) {
+          try {
+            Object.assign(prices, await fetchPrices(gaps))
+          } catch {
+            /* keep what the first call gave us */
+          }
+        }
+        // The on-chain (DEX) endpoint can return null for a listed token such as USDC.
+        // CoinGecko's coin-level endpoint prices those, so ask it for what is still missing.
+        gaps = missing.filter((m) => parse(prices[m]) === null)
+        if (gaps.length) {
+          try {
+            const coin = await call<Record<string, { usd?: number }>>(
+              `/simple/token_price/solana?contract_addresses=${gaps.join(',')}&vs_currencies=usd`,
+            )
+            for (const m of gaps) {
+              const usd = coin[m]?.usd
+              if (typeof usd === 'number') prices[m] = String(usd)
+            }
+          } catch {
+            /* leave it unpriced; the buyer is told so */
+          }
+        }
         for (const m of missing) {
-          const raw = prices[m] ?? null
-          const p = raw === null ? null : Number(raw)
-          out[m] = p !== null && Number.isFinite(p) && p > 0 ? p : null
-          await kv.set(`cg:price:${m}`, { p: out[m] }, { ex: CACHE_SECONDS.price })
+          out[m] = parse(prices[m])
+          // A real price is cached for the normal window; a miss only briefly.
+          await kv.set(`cg:price:${m}`, { p: out[m] }, { ex: out[m] === null ? 5 : CACHE_SECONDS.price })
         }
       }
       return out

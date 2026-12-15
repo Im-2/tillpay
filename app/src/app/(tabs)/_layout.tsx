@@ -1,49 +1,19 @@
-import Ionicons from '@expo/vector-icons/Ionicons'
 import { Tabs } from 'expo-router/js-tabs'
 
-import { C } from '@/features/tillpay/ui'
+import { FloatingTabBar } from '@/features/tillpay/tab-bar'
+import { T } from '@/features/tillpay/theme'
 
 export default function TabsLayout() {
   return (
     <Tabs
-      screenOptions={{
-        headerShown: false,
-        sceneStyle: { backgroundColor: C.bg },
-        tabBarActiveTintColor: C.green,
-        tabBarInactiveTintColor: C.muted,
-        tabBarHideOnKeyboard: true,
-        tabBarStyle: { backgroundColor: C.bg, borderTopColor: C.line, height: 64, paddingTop: 6 },
-        tabBarLabelStyle: { fontSize: 13, fontWeight: '700' },
-      }}
+      tabBar={(props) => <FloatingTabBar {...props} />}
+      screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: T.bg }, tabBarHideOnKeyboard: true }}
     >
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: 'Charge',
-          tabBarIcon: ({ color, size }) => <Ionicons name="calculator" color={color as string} size={size} />,
-        }}
-      />
-      <Tabs.Screen
-        name="pay"
-        options={{
-          title: 'Pay',
-          tabBarIcon: ({ color, size }) => <Ionicons name="phone-portrait" color={color as string} size={size} />,
-        }}
-      />
-      <Tabs.Screen
-        name="sales"
-        options={{
-          title: 'Sales',
-          tabBarIcon: ({ color, size }) => <Ionicons name="receipt" color={color as string} size={size} />,
-        }}
-      />
-      <Tabs.Screen
-        name="shop"
-        options={{
-          title: 'Shop',
-          tabBarIcon: ({ color, size }) => <Ionicons name="storefront" color={color as string} size={size} />,
-        }}
-      />
+      <Tabs.Screen name="index" options={{ title: 'Home' }} />
+      <Tabs.Screen name="sales" options={{ title: 'Sales' }} />
+      <Tabs.Screen name="sell" options={{ title: 'Charge' }} />
+      <Tabs.Screen name="pay" options={{ title: 'Pay' }} />
+      <Tabs.Screen name="shop" options={{ title: 'Settings' }} />
     </Tabs>
   )
 }

@@ -1,3 +1,4 @@
+import { aboutPage, privacyPage, termsPage } from './legal.js'
 import { Hono, type Context } from 'hono'
 import {
   address,
@@ -21,6 +22,7 @@ import {
   type Session,
 } from './auth.js'
 import { PriceUnavailableError, type PriceSource } from './coingecko.js'
+import { SGT_GROUP, type SeekerChecker } from './seeker.js'
 import { formatUnits, parseFiat, usdToBaseUnitsCeil, usdToBaseUnitsFloor } from './money.js'
 import { evaluateShield, type ShieldResult } from './shield.js'
 import {
@@ -62,6 +64,8 @@ export interface Deps {
   prices: PriceSource
   treasury: () => Promise<KeyPairSigner>
   push: PushSender
+  /** Read-only mainnet check for the Seeker Genesis Token. */
+  seeker: SeekerChecker
   baseUrl: string
   now: () => number
 }
@@ -272,6 +276,9 @@ export function createApp(deps: Deps) {
   // ---------- health ----------
 
   app.get('/', (c) => c.json({ name: 'Till Pay API', cluster: 'devnet' }))
+  app.get('/about', (c) => c.html(aboutPage))
+  app.get('/privacy', (c) => c.html(privacyPage))
+  app.get('/terms', (c) => c.html(termsPage))
   app.get('/health', (c) => c.json({ ok: true }))
 
   // ---------- owner auth ----------
@@ -782,6 +789,50 @@ export function createApp(deps: Deps) {
     const updated: Receipt = { ...r, refund: { signature, explorerUrl: explorer(signature), at: new Date(deps.now()).toISOString() } }
     await kv.set(`receipt:${r.id}`, updated)
     return c.json({ receipt: updated })
+  })
+
+
+  // ---------- read-only SKR market data and Seeker check (mainnet, real) ----------
+
+  /** Real mainnet SKR price and liquidity from CoinGecko. The payment itself is test SKR on devnet. */
+  app.get('/skr/market', async (c) => {
+    const skr = getToken('tSKR')!
+    try {
+      const [priceMap, pools] = await Promise.all([prices.tokenPricesUsd([skr.mainnetMint]), prices.pools(skr.mainnetMint)])
+      const priceUsd = priceMap[skr.mainnetMint] ?? null
+      if (priceUsd === null) return fail(503, 'price_unavailable', 'CoinGecko has no SKR price right now.')
+      return c.json({
+        symbol: 'SKR',
+        network: 'mainnet',
+        mint: skr.mainnetMint,
+        priceUsd,
+        liquidityUsd: pools.totalLiquidityUsd,
+        poolCount: pools.poolCount,
+        buys24h: pools.buys24h,
+        sells24h: pools.sells24h,
+        source: 'CoinGecko',
+        note: 'Real mainnet market data. Your payment is test SKR on Solana devnet and moves no real funds.',
+      })
+    } catch (e) {
+      if (!(e instanceof PriceUnavailableError)) throw e
+      return fail(503, 'price_unavailable', 'CoinGecko is unreachable, so Till Pay will not guess a price.')
+    }
+  })
+
+  /** Does this wallet hold a Seeker Genesis Token on mainnet? Cosmetic badge only: it unlocks nothing. */
+  app.get('/seeker/status', async (c) => {
+    const wallet = c.req.query('wallet') ?? ''
+    if (!isAddress(wallet)) return fail(400, 'bad_wallet', 'Invalid wallet address.')
+    const key = `seeker:${wallet}`
+    const cached = await kv.get<{ holds: boolean; count: number }>(key)
+    if (cached) return c.json({ wallet, holdsSgt: cached.holds, count: cached.count, network: 'mainnet', group: SGT_GROUP })
+    try {
+      const mints = await deps.seeker.sgtMints(wallet)
+      await kv.set(key, { holds: mints.length > 0, count: mints.length }, { ex: 600 })
+      return c.json({ wallet, holdsSgt: mints.length > 0, count: mints.length, network: 'mainnet', group: SGT_GROUP })
+    } catch {
+      return fail(503, 'seeker_check_unavailable', 'Could not check Seeker ownership on mainnet right now.')
+    }
   })
 
   // ---------- faucet ----------

@@ -4,6 +4,7 @@ import type { KeyPairSigner } from '@solana/kit'
 import { createApp } from './create-app.js'
 import { createCoinGecko } from './coingecko.js'
 import { expoPushSender } from './push.js'
+import { createSeekerChecker } from './seeker.js'
 import { createRpcChain, loadTreasury } from './solana.js'
 import { createUpstashKv, type Kv } from './store.js'
 
@@ -27,6 +28,8 @@ const api = createApp({
   prices: createCoinGecko({ apiKey: process.env.COINGECKO_API_KEY ?? '', kv }),
   treasury: () => (treasury ??= loadTreasury(process.env.TREASURY_SECRET_KEY)),
   push: expoPushSender,
+  // The Seeker Genesis Token only exists on mainnet; this is a read-only lookup.
+  seeker: createSeekerChecker(process.env.SOLANA_MAINNET_RPC_URL ?? 'https://api.mainnet-beta.solana.com'),
   baseUrl: (process.env.PUBLIC_BASE_URL ?? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? 'localhost'}`).replace(/\/$/, ''),
   now: Date.now,
 })

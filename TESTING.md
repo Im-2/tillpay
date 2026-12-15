@@ -70,3 +70,10 @@ Write down anything that fails: the step number, what you saw, and a screenshot 
 
 ## 14. Other currencies
 - [ ] 14.1 A: currency **INR**. Charge ₹200. B sees the token amounts; on success, A says "Two hundred rupees received".
+
+## Redesign and SKR checks (untested on a real phone)
+
+- **Success screens:** after a buyer pays, the buyer sees a mint "Paid" screen; the seller sees a mint "Received" screen with a drawn tick and counting amount. Not yet seen on screen (the emulator display froze after returning from Fake Wallet). Confirm both, and that haptics and speech still fire.
+- **Seeker owner chip:** on a Seeker whose wallet holds the Seeker Genesis Token, Settings and the price-lock screen should show "Seeker owner". The server check is tested live; the chip itself is not seen.
+- **Real SKR panel:** pay with tSKR and confirm the "Real SKR price · mainnet" panel shows (seen on the emulator).
+- **Tab bar:** Home, Sales, Charge, Pay, Settings. Check it on a phone with gesture navigation.

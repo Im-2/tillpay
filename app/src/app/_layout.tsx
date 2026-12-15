@@ -5,15 +5,15 @@ import { StatusBar } from 'expo-status-bar'
 
 import { AppProviders } from '@/features/core/data-access/app-providers'
 import { loadSession } from '@/features/tillpay/session'
-import { C } from '@/features/tillpay/ui'
+import { T } from '@/features/tillpay/theme'
 
 loadSession()
 
 export default function Layout() {
   return (
     <AppProviders>
-      <StatusBar style="light" />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: C.bg }, animation: 'fade' }}>
+      <StatusBar style="dark" />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: T.bg }, animation: 'fade' }}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="charge/[id]" options={{ gestureEnabled: false }} />
         <Stack.Screen name="pay/[id]" />

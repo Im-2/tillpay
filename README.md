@@ -17,14 +17,16 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 
 | Part | Status |
 |---|---|
-| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 23 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
+| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 27 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
 | Full payment flow on Solana devnet (faucet → sign-in → exchange payment → refund → direct payment) | **Tested:** `scripts/e2e-devnet.ts` sends real devnet transactions, with local keypairs in place of the wallet app |
 | Server deployed at https://tillpay-pi.vercel.app | **Live**, with Upstash Redis (free plan) for charges, quotes, receipts and locks |
 | Live CoinGecko prices | **Tested:** the e2e run and the emulator both quote with live Demo API prices |
 | App on an Android 16 emulator with Fake Wallet: sign-in, shop setup, charge + QR, paste link, test money, live-price quote, 30 s lock, pay, receipt, Sales total, charge expiry | **Tested** against the live server with real devnet transactions |
+| Redesigned light UI (Home, Sales, Charge, Pay, Settings, waiting, price lock, Real SKR panel) | **Checked on the emulator** with screenshots. The mint "Received" and "Paid" success screens and the Seeker owner chip are type-checked but **untested** visually: the emulator's display froze after returning from Fake Wallet |
 | App: typecheck and lint | Passing |
+| Real SKR price and Seeker Genesis Token check | **Tested live** against the deployed server (`/skr/market`, `/seeker/status`), read-only on mainnet |
 | NFC tap (HCE emulate + read), push, widget, speech, seller's "Received" screen, refund from the app to a second wallet | **Untested** on real phones (the emulator has no NFC; refunds are tested in the e2e run). See [TESTING.md](TESTING.md) |
-| APK | Not yet built |
+| Signed release APK | See the GitHub release for the file and its signature check. Installing and running it on real hardware is **untested** |
 
 ## Test it in 3 minutes
 
@@ -83,6 +85,35 @@ The buyer sees the real reason and the real figure, for example "Only $3,121 of 
   - Attendants can take payments but can't change the shop, change the payout or refund.
 - **No secrets in the app or the repo.** The CoinGecko key, treasury key and Redis credentials live only in Vercel environment variables. See [`server/.env.example`](server/.env.example).
 - **Faucet** is limited to once per wallet per day and 5 per IP per day.
+
+## What is real and what is simulated
+
+| | Real | Simulated |
+|---|---|---|
+| Token prices, FX rates, pool liquidity | Live from CoinGecko | – |
+| SKR price and liquidity shown when a buyer picks SKR | **Real mainnet** data from CoinGecko, labelled "Real SKR price · mainnet" | – |
+| Seeker owner badge | **Real mainnet** read-only check for the Seeker Genesis Token, through our server | – |
+| The payment itself | A real Solana transaction, signed in a real wallet | On **devnet** with **test tokens** (tUSDC, tSKR, tBONK, tJUP). No real funds move |
+| tSKR | – | A devnet token we created. It is priced from the real SKR price but has no value |
+| The exchange when the buyer's token differs from the payout token | – | The treasury stands in for a swap route |
+| Receipts, refunds, push, shield, price lock | Real server logic, tested | – |
+
+Verified Solana Mobile facts (checked on mainnet, not taken from memory):
+
+- **SKR mint** `SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3` (SPL token, 6 decimals). Source: [docs.solanamobile.com SKR page](https://docs.solanamobile.com/solana-mobile-stack/skr).
+- **Seeker Genesis Token** group and metadata address `GT22s89nU4iWFkNXj1Bw6uYhJJWDRPpShHt4Bk8f99Te` (Token-2022, "Seeker Genesis Token"). Checked with the official [`@solana-mobile/skr-genesis-token`](https://docs.solanamobile.com/solana-mobile-stack/seeker-genesis-token) package. The docs warn that a device-model check can be spoofed, so Till Pay uses the token, and treats the badge as informational only. It never changes what a buyer can pay.
+
+## dApp Store readiness
+
+| Item | Status |
+|---|---|
+| Signed release APK (own release key, `arm64-v8a`) | Built by `scripts/build-release.sh`. The key is kept out of the repo |
+| Package name `com.tillpay.app` | Set |
+| 512×512 icon (opaque) and 1200×600 banner | In [`docs/listing`](docs/listing) |
+| 4–8 screenshots (portrait, same size) | In [`docs/listing`](docs/listing) |
+| Public website, privacy policy and terms (each its own HTTPS page) | [about](https://tillpay-pi.vercel.app/about), [privacy](https://tillpay-pi.vercel.app/privacy), [terms](https://tillpay-pi.vercel.app/terms) |
+| Publisher account, identity check (KYC), publisher wallet, App NFT, submission | **Not done.** These need the owner's own sign-in and wallet at [publish.solanamobile.com](https://publish.solanamobile.com) |
+| Listing copy | [`docs/listing/LISTING.md`](docs/listing/LISTING.md) |
 
 ## What is simulated on devnet
 

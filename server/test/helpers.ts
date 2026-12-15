@@ -143,6 +143,8 @@ export async function setup() {
   const prices = createFakePrices()
   const treasury = await generateKeyPairSigner()
   const pushed: unknown[] = []
+  const seekerHolders = new Set<string>()
+  let seekerDown = false
   const deps: Deps = {
     kv,
     chain,
@@ -150,6 +152,12 @@ export async function setup() {
     treasury: async () => treasury,
     push: async (m) => {
       pushed.push(...m)
+    },
+    seeker: {
+      async sgtMints(wallet) {
+        if (seekerDown) throw new Error('mainnet unreachable')
+        return seekerHolders.has(wallet) ? ['SGTmintFake111111111111111111111111111111111'] : []
+      },
     },
     baseUrl: 'https://tillpay.test',
     now: () => clock,
@@ -200,6 +208,10 @@ export async function setup() {
     prices,
     treasury,
     pushed,
+    seekerHolders,
+    setSeekerDown: (v: boolean) => {
+      seekerDown = v
+    },
     call,
     signInOwner,
     ownerWithShop,

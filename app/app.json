@@ -2,7 +2,7 @@
   "expo": {
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#0A0F0B",
+        "backgroundColor": "#F2F2F4",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -61,7 +61,7 @@
             "image": "./assets/images/splash-icon.png",
             "imageWidth": 76
           },
-          "backgroundColor": "#208AEF"
+          "backgroundColor": "#F2F2F4"
         }
       ],
       "expo-status-bar",
@@ -104,7 +104,7 @@
       [
         "expo-notifications",
         {
-          "color": "#2EE66B"
+          "color": "#2F6FEB"
         }
       ],
       "expo-secure-store",
@@ -129,7 +129,7 @@
     ],
     "scheme": "tillpay",
     "slug": "till-pay",
-    "userInterfaceStyle": "dark",
+    "userInterfaceStyle": "light",
     "web": {
       "favicon": "./assets/images/favicon.png",
       "output": "static"

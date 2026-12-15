@@ -2,12 +2,13 @@ import Ionicons from '@expo/vector-icons/Ionicons'
 import { router, useLocalSearchParams } from 'expo-router'
 import { useMobileWallet } from '@wallet-ui/react-native-kit'
 import { useEffect, useState } from 'react'
-import { ActivityIndicator, Linking, Pressable, StyleSheet, Text, View } from 'react-native'
+import { ActivityIndicator, Linking, StyleSheet, Text, View } from 'react-native'
 
 import { api, ApiError, type Receipt } from '@/features/tillpay/api'
 import { useSession } from '@/features/tillpay/session'
 import { isUserCancel, signServerTransaction } from '@/features/tillpay/tx'
-import { Button, C, Card, CoinGeckoAttribution, ErrorText, Muted, Screen, formatFiat, formatToken, formatUsd } from '@/features/tillpay/ui'
+import { T } from '@/features/tillpay/theme'
+import { Button, Card, CoinGeckoAttribution, ErrorText, FadeIn, Muted, Press, Screen, StatusChip, TokenAvatar, formatFiat, formatToken, formatUsd } from '@/features/tillpay/ui'
 
 export default function ReceiptScreen() {
   const { id } = useLocalSearchParams<{ id: string }>()
@@ -48,19 +49,20 @@ export default function ReceiptScreen() {
 
   return (
     <Screen>
-      <Pressable onPress={() => router.back()} hitSlop={12}>
-        <Ionicons name="arrow-back" size={28} color={C.fg} />
-      </Pressable>
-      {!r && !error && <ActivityIndicator color={C.green} />}
+      <Press onPress={() => router.back()} label="Back" style={{ alignSelf: 'flex-start' }} innerStyle={st.round}>
+        <Ionicons name="arrow-back" size={24} color={T.ink} />
+      </Press>
+      {!r && !error && <ActivityIndicator color={T.blue} />}
       <ErrorText>{!r ? error : null}</ErrorText>
       {r && (
         <>
-          <View style={{ alignItems: 'center', gap: 4 }}>
+          <FadeIn style={{ alignItems: 'center', gap: 6 }}>
+            <TokenAvatar symbol={r.paid.symbol} size={56} />
             <Muted>Receipt</Muted>
             <Text style={st.amount}>{formatFiat(r.fiatAmount, r.currency)}</Text>
             <Muted>{new Date(r.paidAt).toLocaleString()}</Muted>
-            {r.refund && <Text style={st.refunded}>Refunded</Text>}
-          </View>
+            {r.refund ? <StatusChip tone="bad" label="Refunded" icon="return-up-back" /> : <StatusChip tone="good" label="Paid" icon="checkmark" />}
+          </FadeIn>
           <Card>
             <Row k="Paid with" v={`${formatToken(r.paid.amount)} ${r.paid.symbol}`} />
             <Row k="Rate used" v={`1 ${r.paid.symbol} = ${formatUsd(r.paid.priceUsd)}`} />
@@ -71,7 +73,7 @@ export default function ReceiptScreen() {
             <Row k="Buyer" v={`${r.buyer.slice(0, 4)}…${r.buyer.slice(-4)}`} />
             <CoinGeckoAttribution style={{ alignSelf: 'flex-start' }} />
           </Card>
-          <Button label="View on Solana Explorer" kind="secondary" onPress={() => void Linking.openURL(r.explorerUrl)} />
+          <Button label="View on Solana Explorer" kind="secondary" icon={<Ionicons name="open-outline" size={20} color={T.ink} />} onPress={() => void Linking.openURL(r.explorerUrl)} />
           {r.refund && <Button label="View refund on Explorer" kind="ghost" onPress={() => void Linking.openURL(r.refund!.explorerUrl)} />}
           {session.role === 'owner' && !r.refund && r.buyer === r.seller && (
             <Muted>Paid from the shop’s own wallet, so there is nothing to refund.</Muted>
@@ -80,14 +82,14 @@ export default function ReceiptScreen() {
             <Button label="Refund" kind="danger" onPress={() => setConfirming(true)} />
           )}
           {confirming && !r.refund && (
-            <Card style={{ borderColor: '#4A1F1F' }}>
+            <View style={st.confirmCard}>
               <Text style={st.confirm}>
                 Send {formatToken(r.received.amount)} {r.received.symbol} back to the buyer?
               </Text>
               <Muted>Your wallet signs the refund. Each sale can be refunded once.</Muted>
               <Button label="Refund now" kind="danger" loading={refunding} onPress={() => void refund()} />
               <Button label="Keep the sale" kind="ghost" onPress={() => setConfirming(false)} disabled={refunding} />
-            </Card>
+            </View>
           )}
           <ErrorText>{error}</ErrorText>
         </>
@@ -106,10 +108,11 @@ function Row({ k, v }: { k: string; v: string }) {
 }
 
 const st = StyleSheet.create({
-  amount: { color: C.fg, fontSize: 60, fontWeight: '900' },
-  refunded: { color: C.amber, fontSize: 18, fontWeight: '800' },
-  row: { flexDirection: 'row', justifyContent: 'space-between', gap: 12, paddingVertical: 4 },
-  k: { color: C.muted, fontSize: 15 },
-  v: { color: C.fg, fontSize: 15, fontWeight: '700', flexShrink: 1, textAlign: 'right' },
-  confirm: { color: C.fg, fontSize: 19, fontWeight: '800' },
+  round: { width: 48, height: 48, borderRadius: 24, backgroundColor: T.card, alignItems: 'center', justifyContent: 'center', ...T.shadow },
+  amount: { color: T.ink, fontSize: 56, fontWeight: '800', letterSpacing: -1.5 },
+  row: { flexDirection: 'row', justifyContent: 'space-between', gap: 12, paddingVertical: 6 },
+  k: { color: T.subText, fontSize: 15 },
+  v: { color: T.ink, fontSize: 15, fontWeight: '600', flexShrink: 1, textAlign: 'right' },
+  confirmCard: { backgroundColor: T.redTint, borderRadius: T.radius.card, padding: 20, gap: 12 },
+  confirm: { color: T.ink, fontSize: 19, fontWeight: '800' },
 })

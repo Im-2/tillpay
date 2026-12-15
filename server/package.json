@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@solana-mobile/skr-genesis-token": "^1.0.2",
     "@solana-program/memo": "^0.16.0",
     "@solana-program/system": "^0.16.0",
     "@solana-program/token": "^0.18.0",

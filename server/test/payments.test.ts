@@ -392,3 +392,43 @@ describe('faucet', () => {
     expect(over.json.error).toBe('faucet_ip')
   })
 })
+
+describe('SKR market data and Seeker badge (read-only, mainnet)', () => {
+  it('returns the real mainnet SKR price and liquidity, labelled as such', async () => {
+    const s = await setup()
+    const r = await s.call('GET', '/skr/market')
+    expect(r.status).toBe(200)
+    expect(r.json.network).toBe('mainnet')
+    expect(r.json.mint).toBe('SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3')
+    expect(r.json.priceUsd).toBe(0.0084)
+    expect(r.json.liquidityUsd).toBe(900_000)
+    expect(r.json.note).toContain('devnet')
+  })
+
+  it('says so when CoinGecko is down instead of guessing', async () => {
+    const s = await setup()
+    s.prices.setDown(true)
+    const r = await s.call('GET', '/skr/market')
+    expect(r.status).toBe(503)
+    expect(r.json.error).toBe('price_unavailable')
+  })
+
+  it('reports whether a wallet holds a Seeker Genesis Token', async () => {
+    const s = await setup()
+    const holder = (await generateKeyPairSigner()).address
+    const other = (await generateKeyPairSigner()).address
+    s.seekerHolders.add(holder)
+    expect((await s.call('GET', `/seeker/status?wallet=${holder}`)).json).toMatchObject({ holdsSgt: true, count: 1, network: 'mainnet' })
+    expect((await s.call('GET', `/seeker/status?wallet=${other}`)).json.holdsSgt).toBe(false)
+  })
+
+  it('refuses a malformed wallet and reports a mainnet outage plainly', async () => {
+    const s = await setup()
+    expect((await s.call('GET', '/seeker/status?wallet=nope')).status).toBe(400)
+    s.setSeekerDown(true)
+    const w = (await generateKeyPairSigner()).address
+    const r = await s.call('GET', `/seeker/status?wallet=${w}`)
+    expect(r.status).toBe(503)
+    expect(r.json.error).toBe('seeker_check_unavailable')
+  })
+})

@@ -1,46 +1,121 @@
-import { ActivityIndicator, Linking, Pressable, ScrollView, StyleSheet, Text, View, type TextStyle, type ViewStyle } from 'react-native'
+import Ionicons from '@expo/vector-icons/Ionicons'
+import { useEffect, useState, type PropsWithChildren, type ReactNode } from 'react'
+import {
+  ActivityIndicator,
+  Animated,
+  Linking,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+  type StyleProp,
+  type TextStyle,
+  type ViewStyle,
+} from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import type { PropsWithChildren, ReactNode } from 'react'
 
-/** Till Pay terminal palette: dark, high contrast, readable at arm's length. */
-export const C = {
-  bg: '#0A0F0B',
-  card: '#141B16',
-  cardHi: '#1C2620',
-  line: '#26322A',
-  fg: '#F4F7F2',
-  muted: '#93A096',
-  green: '#2EE66B',
-  greenInk: '#05210F',
-  amber: '#FFC94D',
-  red: '#FF6B6B',
-  blue: '#7CC4FF',
-}
+import { T, TOKEN_COLORS } from './theme'
+
+export { T }
 
 export const CURRENCY_SYMBOL: Record<string, string> = { USD: '$', EUR: '€', GBP: '£', INR: '₹', NGN: '₦' }
 
-export function Screen({ children, scroll = true, style }: PropsWithChildren<{ scroll?: boolean; style?: ViewStyle }>) {
+/** Space under content on screens that sit behind the floating tab bar. */
+export const TAB_BAR_SPACE = 120
+
+export function Screen({
+  children,
+  scroll = true,
+  style,
+  tabs,
+  bg,
+}: PropsWithChildren<{ scroll?: boolean; style?: StyleProp<ViewStyle>; tabs?: boolean; bg?: string }>) {
   const insets = useSafeAreaInsets()
-  const pad = { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 16 }
-  if (!scroll) return <View style={[s.screen, pad, style]}>{children}</View>
+  const pad = { paddingTop: insets.top + 12, paddingBottom: insets.bottom + (tabs ? TAB_BAR_SPACE : 24) }
+  const back = { backgroundColor: bg ?? T.bg }
+  if (!scroll) return <View style={[s.screen, back, pad, style]}>{children}</View>
   return (
-    <ScrollView style={s.screenScroll} contentContainerStyle={[s.screenContent, pad, style]} keyboardShouldPersistTaps="handled">
+    <ScrollView style={[s.screenScroll, back]} contentContainerStyle={[s.screenContent, pad, style]} keyboardShouldPersistTaps="handled">
       {children}
     </ScrollView>
   )
 }
 
-export function Title({ children, style }: PropsWithChildren<{ style?: TextStyle }>) {
+export function Title({ children, style }: PropsWithChildren<{ style?: StyleProp<TextStyle> }>) {
   return <Text style={[s.title, style]}>{children}</Text>
 }
 
-export function Muted({ children, style }: PropsWithChildren<{ style?: TextStyle }>) {
+export function Muted({ children, style }: PropsWithChildren<{ style?: StyleProp<TextStyle> }>) {
   return <Text style={[s.muted, style]}>{children}</Text>
 }
 
-export function Card({ children, style }: PropsWithChildren<{ style?: ViewStyle }>) {
-  return <View style={[s.card, style]}>{children}</View>
+export function Label({ children, style }: PropsWithChildren<{ style?: StyleProp<TextStyle> }>) {
+  return <Text style={[s.label, style]}>{children}</Text>
 }
+
+/** Fades and lifts into place with a gentle spring. */
+export function FadeIn({ children, delay = 0, style }: PropsWithChildren<{ delay?: number; style?: StyleProp<ViewStyle> }>) {
+  const [v] = useState(() => new Animated.Value(0))
+  useEffect(() => {
+    Animated.spring(v, { toValue: 1, delay, friction: 9, tension: 60, useNativeDriver: true }).start()
+  }, [v, delay])
+  return (
+    <Animated.View style={[style, { opacity: v, transform: [{ translateY: v.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }] }]}>
+      {children}
+    </Animated.View>
+  )
+}
+
+export function Card({ children, style, delay }: PropsWithChildren<{ style?: StyleProp<ViewStyle>; delay?: number }>) {
+  return (
+    <FadeIn delay={delay}>
+      <View style={[s.card, style]}>{children}</View>
+    </FadeIn>
+  )
+}
+
+/** Press feedback for anything tappable: a small spring squeeze. */
+export function Press({
+  children,
+  onPress,
+  onLongPress,
+  disabled,
+  style,
+  innerStyle,
+  label,
+  role = 'button',
+}: PropsWithChildren<{
+  onPress?: () => void
+  onLongPress?: () => void
+  disabled?: boolean
+  /** Layout style (flex, margin, alignSelf) for the touchable. */
+  style?: StyleProp<ViewStyle>
+  /** Visual style for the squeezing surface. */
+  innerStyle?: StyleProp<ViewStyle>
+  label?: string
+  role?: 'button' | 'link' | 'tab'
+}>) {
+  const [v] = useState(() => new Animated.Value(1))
+  const to = (x: number) => Animated.spring(v, { toValue: x, speed: 40, bounciness: 6, useNativeDriver: true }).start()
+  return (
+    <Pressable
+      accessibilityRole={role}
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: !!disabled }}
+      onPress={onPress}
+      onLongPress={onLongPress}
+      onPressIn={() => to(0.96)}
+      onPressOut={() => to(1)}
+      disabled={disabled}
+      style={style}
+    >
+      <Animated.View style={[innerStyle, { transform: [{ scale: v }] }]}>{children}</Animated.View>
+    </Pressable>
+  )
+}
+
+type Kind = 'primary' | 'secondary' | 'danger' | 'ghost'
 
 export function Button({
   label,
@@ -53,50 +128,109 @@ export function Button({
 }: {
   label: string
   onPress: () => void
-  kind?: 'primary' | 'secondary' | 'danger' | 'ghost'
+  kind?: Kind
   disabled?: boolean
   loading?: boolean
   icon?: ReactNode
-  style?: ViewStyle
+  style?: StyleProp<ViewStyle>
 }) {
-  const bg = { primary: C.green, secondary: C.cardHi, danger: '#3A1717', ghost: 'transparent' }[kind]
-  const fg = { primary: C.greenInk, secondary: C.fg, danger: C.red, ghost: C.muted }[kind]
+  const look: Record<Kind, { bg: string; fg: string; shadow: boolean }> = {
+    primary: { bg: T.blue, fg: '#FFFFFF', shadow: false },
+    secondary: { bg: T.card, fg: T.ink, shadow: true },
+    danger: { bg: T.redTint, fg: T.red, shadow: false },
+    ghost: { bg: 'transparent', fg: T.subText, shadow: false },
+  }
+  const l = look[kind]
   return (
-    <Pressable
-      accessibilityRole="button"
+    <Press
       onPress={onPress}
       disabled={disabled || loading}
-      style={({ pressed }) => [s.button, { backgroundColor: bg, opacity: disabled ? 0.4 : pressed ? 0.8 : 1 }, style]}
+      label={label}
+      style={[{ opacity: disabled ? 0.45 : 1, alignSelf: 'stretch' }, style]}
+      innerStyle={[s.button, { backgroundColor: l.bg }, l.shadow && T.shadow]}
     >
-      {loading ? <ActivityIndicator color={fg} /> : icon}
-      <Text style={[s.buttonText, { color: fg }]}>{label}</Text>
-    </Pressable>
+      {loading ? <ActivityIndicator color={l.fg} /> : icon}
+      <Text style={[s.buttonText, { color: l.fg }]}>{label}</Text>
+    </Press>
   )
 }
 
 export function Chip({ label, selected, onPress }: { label: string; selected: boolean; onPress: () => void }) {
   return (
-    <Pressable onPress={onPress} style={[s.chip, selected && { backgroundColor: C.green, borderColor: C.green }]}>
-      <Text style={[s.chipText, selected && { color: C.greenInk }]}>{label}</Text>
-    </Pressable>
+    <Press
+      onPress={onPress}
+      label={label}
+      innerStyle={[s.chip, selected && { backgroundColor: T.blue }]}
+    >
+      <Text style={[s.chipText, selected && { color: '#FFFFFF' }]}>{label}</Text>
+    </Press>
+  )
+}
+
+type Tone = 'good' | 'bad' | 'info' | 'warn' | 'plain'
+const TONES: Record<Tone, { bg: string; fg: string }> = {
+  good: { bg: T.mint, fg: T.green },
+  bad: { bg: T.redTint, fg: T.red },
+  info: { bg: T.lilac, fg: T.lilacInk },
+  warn: { bg: T.amberTint, fg: T.amber },
+  plain: { bg: T.bg, fg: T.subText },
+}
+
+/** Small status pill: Paid, Refunded, Refused, Test token. */
+export function StatusChip({ label, tone = 'plain', icon }: { label: string; tone?: Tone; icon?: keyof typeof Ionicons.glyphMap }) {
+  const t = TONES[tone]
+  return (
+    <View style={[s.status, { backgroundColor: t.bg }]}>
+      {icon && <Ionicons name={icon} size={13} color={t.fg} />}
+      <Text style={[s.statusText, { color: t.fg }]}>{label}</Text>
+    </View>
   )
 }
 
 export function TestBadge() {
+  return <StatusChip label="Test token" tone="warn" />
+}
+
+/** Round coloured badge with a white icon. */
+export function IconBadge({ name, color = T.blue, size = 44 }: { name: keyof typeof Ionicons.glyphMap; color?: string; size?: number }) {
   return (
-    <View style={s.testBadge}>
-      <Text style={s.testBadgeText}>TEST TOKEN</Text>
+    <View style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: color, alignItems: 'center', justifyContent: 'center' }}>
+      <Ionicons name={name} size={size * 0.5} color="#FFFFFF" />
+    </View>
+  )
+}
+
+/** Token avatar: a coloured circle with the symbol's first letters. We do not ship logos we do not have. */
+export function TokenAvatar({ symbol, size = 44 }: { symbol: string; size?: number }) {
+  const initial = symbol.replace(/^t/, '').slice(0, 3).toUpperCase() || '?'
+  return (
+    <View
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size / 2,
+        backgroundColor: TOKEN_COLORS[symbol] ?? T.sub,
+        alignItems: 'center',
+        justifyContent: 'center',
+      }}
+    >
+      <Text style={{ color: '#FFFFFF', fontWeight: '800', fontSize: size * (initial.length > 1 ? 0.28 : 0.42) }}>{initial}</Text>
     </View>
   )
 }
 
 export function ErrorText({ children }: PropsWithChildren) {
   if (!children) return null
-  return <Text style={s.error}>{children}</Text>
+  return (
+    <View style={s.errorBox}>
+      <Ionicons name="alert-circle" size={18} color={T.red} style={{ marginTop: 1 }} />
+      <Text style={s.error}>{children}</Text>
+    </View>
+  )
 }
 
 /** Required wherever CoinGecko data is shown (CoinGecko attribution guide). */
-export function CoinGeckoAttribution({ style }: { style?: ViewStyle }) {
+export function CoinGeckoAttribution({ style }: { style?: StyleProp<ViewStyle> }) {
   return (
     <Pressable
       accessibilityRole="link"
@@ -104,7 +238,7 @@ export function CoinGeckoAttribution({ style }: { style?: ViewStyle }) {
       style={[s.attr, style]}
     >
       <Text style={s.attrText}>
-        Price data by <Text style={{ color: '#8DC63F', fontWeight: '700' }}>CoinGecko</Text>
+        Price data by <Text style={{ color: '#6FA82E', fontWeight: '700' }}>CoinGecko</Text>
       </Text>
     </Pressable>
   )
@@ -131,27 +265,37 @@ export function formatUsd(n: number) {
 }
 
 export const s = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: C.bg, paddingHorizontal: 20, gap: 16 },
-  screenScroll: { flex: 1, backgroundColor: C.bg },
-  screenContent: { flexGrow: 1, paddingHorizontal: 20, gap: 16 },
-  title: { color: C.fg, fontSize: 28, fontWeight: '800' },
-  muted: { color: C.muted, fontSize: 15, lineHeight: 21 },
-  card: { backgroundColor: C.card, borderRadius: 20, padding: 18, gap: 10, borderWidth: 1, borderColor: C.line },
+  screen: { flex: 1, paddingHorizontal: T.space.lg, gap: T.space.md },
+  screenScroll: { flex: 1 },
+  screenContent: { flexGrow: 1, paddingHorizontal: T.space.lg, gap: T.space.md },
+  title: { color: T.ink, fontSize: 28, fontWeight: '800', letterSpacing: -0.5 },
+  muted: { color: T.subText, fontSize: 15, lineHeight: 21 },
+  label: { color: T.subText, fontSize: 13, fontWeight: '500' },
+  card: { backgroundColor: T.card, borderRadius: T.radius.card, padding: 20, gap: 12, ...T.shadow },
   button: {
-    minHeight: 60,
-    borderRadius: 18,
-    paddingHorizontal: 20,
+    minHeight: 56,
+    borderRadius: T.radius.pill,
+    paddingHorizontal: 24,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: 10,
+    width: '100%',
   },
-  buttonText: { fontSize: 19, fontWeight: '800' },
-  chip: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 999, borderWidth: 1, borderColor: C.line, backgroundColor: C.card },
-  chipText: { color: C.fg, fontWeight: '700', fontSize: 15 },
-  testBadge: { backgroundColor: '#3A2E0A', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2, alignSelf: 'flex-start' },
-  testBadgeText: { color: C.amber, fontSize: 10, fontWeight: '800', letterSpacing: 0.5 },
-  error: { color: C.red, fontSize: 15, lineHeight: 21 },
-  attr: { alignSelf: 'center', paddingVertical: 6 },
-  attrText: { color: C.muted, fontSize: 13 },
+  buttonText: { fontSize: 17, fontWeight: '700' },
+  chip: {
+    minHeight: T.touch,
+    paddingHorizontal: 18,
+    borderRadius: T.radius.pill,
+    backgroundColor: T.bg,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  chipText: { color: T.ink, fontWeight: '600', fontSize: 15 },
+  status: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 14, alignSelf: 'flex-start', maxWidth: '100%' },
+  statusText: { fontSize: 12, fontWeight: '700', flexShrink: 1 },
+  errorBox: { flexDirection: 'row', gap: 8, backgroundColor: T.redTint, borderRadius: T.radius.md, padding: 12 },
+  error: { color: T.red, fontSize: 14, lineHeight: 20, flex: 1 },
+  attr: { alignSelf: 'center', paddingVertical: 12, minHeight: 40, justifyContent: 'center' },
+  attrText: { color: T.subText, fontSize: 13 },
 })
