@@ -10,7 +10,7 @@ import { parsePairingCode } from '@/features/tillpay/pay-link'
 import { registerForSalePush } from '@/features/tillpay/push'
 import { clearSession, saveSession, useSession } from '@/features/tillpay/session'
 import { isUserCancel, toBase64 } from '@/features/tillpay/tx'
-import { signInInSession, type WalletSession } from '@/features/tillpay/wallet-session'
+import { sessionRunner, signInWithWallet } from '@/features/tillpay/wallet-session'
 import { useSeekerOwner } from '@/features/tillpay/skr'
 import { T } from '@/features/tillpay/theme'
 import { Button, Card, Chip, ErrorText, IconBadge, Muted, Press, Screen, StatusChip, Title } from '@/features/tillpay/ui'
@@ -34,19 +34,12 @@ function SignedOut() {
   async function signIn() {
     setBusy(true)
     setError(null)
-    let result: { address: string; message: string; payload: Uint8Array } | undefined
     try {
-      // One wallet session for connect + challenge + signature (see wallet-session.ts).
-      const signed = await wallet.connectAnd((w) =>
-        signInInSession(w as unknown as WalletSession, wallet, async (addr) => {
-          const ch = await api<{ message: string }>('/auth/challenge', { body: { wallet: addr }, auth: false })
-          return ch.message
-        }).then((r) => {
-          result = r
-        }) as never,
-      )
-      void signed
-      if (!result) throw new Error('The wallet did not sign.')
+      // Two wallet sessions sharing one auth token (see wallet-session.ts).
+      const result = await signInWithWallet(sessionRunner(wallet.connectAnd as never), wallet, async (addr) => {
+        const ch = await api<{ message: string }>('/auth/challenge', { body: { wallet: addr }, auth: false })
+        return ch.message
+      })
       const res = await api<{ token: string; shop: Shop | null }>('/auth/verify', {
         body: { wallet: result.address, message: result.message, signature: toBase64(result.payload) },
         auth: false,

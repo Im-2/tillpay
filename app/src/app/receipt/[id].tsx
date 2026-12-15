@@ -7,7 +7,7 @@ import { ActivityIndicator, Linking, StyleSheet, Text, View } from 'react-native
 import { api, ApiError, type Receipt } from '@/features/tillpay/api'
 import { useSession } from '@/features/tillpay/session'
 import { isUserCancel, signServerTransactionInSession } from '@/features/tillpay/tx'
-import type { WalletSession } from '@/features/tillpay/wallet-session'
+import { sessionRunner } from '@/features/tillpay/wallet-session'
 import { T } from '@/features/tillpay/theme'
 import { Button, Card, CoinGeckoAttribution, ErrorText, FadeIn, Muted, Press, Screen, StatusChip, TokenAvatar, formatFiat, formatToken, formatUsd } from '@/features/tillpay/ui'
 
@@ -32,14 +32,8 @@ export default function ReceiptScreen() {
     setError(null)
     try {
       const built = await api<{ refundId: string; transaction: string }>(`/receipts/${r.id}/refund`, { method: 'POST', body: {} })
-      // Authorize and sign in one wallet session, and only accept the shop owner's account.
-      let signed = ''
-      await wallet.connectAnd((w) =>
-        signServerTransactionInSession(w as unknown as WalletSession, wallet, r.seller, built.transaction).then((x) => {
-          signed = x
-        }) as never,
-      )
-      if (!signed) throw new Error('The wallet did not sign.')
+      // Connect, then re-authorize with that session's token and sign; only accept the shop owner's account.
+      const signed = await signServerTransactionInSession(sessionRunner(wallet.connectAnd as never), wallet, r.seller, built.transaction)
       const res = await api<{ receipt: Receipt }>(`/refunds/${built.refundId}/submit`, { body: { transaction: signed } })
       setR(res.receipt)
       setConfirming(false)
