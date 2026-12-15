@@ -1,4 +1,5 @@
 import Ionicons from '@expo/vector-icons/Ionicons'
+import * as Clipboard from 'expo-clipboard'
 import { useKeepAwake } from 'expo-keep-awake'
 import { router, useLocalSearchParams } from 'expo-router'
 import { useEffect, useRef, useState } from 'react'
@@ -18,6 +19,7 @@ export default function ChargeScreen() {
   const [status, setStatus] = useState<ChargeStatus['status']>('open')
   const [receipt, setReceipt] = useState<Receipt | null>(null)
   const [tap, setTap] = useState<TapState>('starting')
+  const [copied, setCopied] = useState(false)
   const [cancelling, setCancelling] = useState(false)
   const emitter = useRef<{ stop(): Promise<void> } | null>(null)
 
@@ -118,6 +120,11 @@ export default function ChargeScreen() {
           <QRCode value={url} size={200} backgroundColor="#FFFFFF" color="#000000" />
         </View>
         <Muted style={{ textAlign: 'center' }}>No NFC? The buyer scans this with Till Pay, or pastes the link.</Muted>
+        <Button
+          label={copied ? 'Link copied' : 'Copy payment link'}
+          kind="ghost"
+          onPress={() => void Clipboard.setStringAsync(url).then(() => setCopied(true))}
+        />
       </View>
 
       <View style={st.waiting}>

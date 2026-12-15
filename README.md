@@ -1,0 +1,115 @@
+# Till Pay
+
+**Your Android phone becomes a payment terminal.** The seller types a price. The buyer taps their phone against the seller's and pays with whatever token they hold. The seller's phone says "Five dollars received" only after Solana has confirmed the payment.
+
+> The customer's screen said paid. The seller's account said nothing.
+> Till Pay makes the seller's own phone the proof.
+
+Built for the Long Tail hackathon (CoinGecko × Superteam), Seeker Mobile Apps track. Runs on **Solana devnet**.
+
+## The problem
+
+On 1 September 2026, Onmanorama reported a case from Muvattupuzha, Kerala. A well-dressed customer chose silver ornaments worth ₹16,000 at a jewellery store. He then held up his phone showing what looked like a successful Google Pay transfer to the shop. Staff handed over the jewellery. Days later, a routine account check showed that no money had arrived. After the incident, local traders warned shopkeepers to "never rely on screenshots or verbal assurances" and to check every payment on their own device instead. ([source](https://www.onmanorama.com/news/kerala/2026/09/01/google-pay-scam-jewelry-theft-muvattupuzha.html))
+
+That was a bank payment app, not crypto. Till Pay is built to prevent this kind of fraud. The buyer's screen proves nothing, so the seller's phone announces a sale only after the server has checked the payment on chain: right recipient, right token, right amount.
+
+## Status: what is tested and what isn't
+
+| Part | Status |
+|---|---|
+| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 21 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
+| Full payment flow on Solana devnet (faucet → sign-in → exchange payment → refund → direct payment) | **Tested:** `scripts/e2e-devnet.ts` sends real devnet transactions, with local keypairs in place of the wallet app |
+| Server deployed at https://tillpay-pi.vercel.app | **Live** (`/health`, `/tokens`). Endpoints that store data need Redis, which is not connected yet |
+| Live CoinGecko prices | **Untested** until the API key is added. The e2e run used fixed test prices and says so |
+| App: typecheck and lint | Passing |
+| NFC tap (HCE emulate + read), Mobile Wallet Adapter signing, push, widget, speech | **Untested** on real phones. See [TESTING.md](TESTING.md) |
+| APK | Not yet built |
+
+## Test it in 3 minutes
+
+> **Untested:** written before the first phone run.
+
+1. Install the APK from the latest [GitHub release](https://github.com/Im-2/tillpay/releases) on an Android phone. Allow installs from unknown sources.
+2. Install a devnet wallet. On a Seeker, use the built-in Seed Vault Wallet. Anywhere else, install **Fake Wallet**, the Mobile Wallet Adapter test wallet from [solana-mobile/mobile-wallet-adapter](https://github.com/solana-mobile/mobile-wallet-adapter) (`android/fakewallet`), and set it to devnet.
+3. **Seller:** open Till Pay → **Shop** → *Sign in with wallet* → approve the sign-in message. Name the shop, then pick a currency and what you want to receive.
+4. **Charge:** type `2.50` → **Charge**. The screen shows a QR code and, on NFC phones, "Ready to tap".
+5. **Buyer, one device:** tap **Copy payment link** under the QR. Go to **Pay** → **Paste** → **Open**. With two phones, tap them back to back or scan the QR.
+6. Connect your wallet → **Get test money** (devnet SOL plus test tokens).
+7. Pick any token. You have a 30-second price lock. Tap **Pay** and approve in the wallet.
+8. The seller's screen turns green and says "Two dollars fifty received".
+
+## How Coingecko API is used
+
+All CoinGecko calls run on the server with a free **Demo** key (header `x-cg-demo-api-key`). The key is never in the app.
+
+| Endpoint | Used for | Cache |
+|---|---|---|
+| `/onchain/simple/networks/solana/token_price/{addresses}` | USD price of every token the buyer could pay with, plus the payout token | 20 s |
+| `/onchain/networks/solana/tokens/{address}/pools` | Junk-token shield: total `reserve_in_usd`, oldest `pool_created_at`, 24 h buys/sells | 5 min |
+| `/exchange_rates` | Converting the seller's fiat price (EUR, GBP, INR, NGN) to USD | 60 s |
+| `/onchain/networks/solana/tokens/{address}/info` | Token name and logo | 1 day |
+
+Each devnet test token is priced from a real mainnet token: tUSDC→USDC, tSKR→SKR, tBONK→BONK, tJUP→JUP. Every mint address was checked against CoinGecko's own coin data.
+
+**Junk-token shield** (constants in `server/src/shield.ts`). A token is refused if any of these is true:
+
+- total pool liquidity is under $50,000
+- its oldest pool is under 24 hours old
+- it has no price
+- the payment would be over 1% of its liquidity
+
+The buyer sees the real reason and the real figure, for example "Only $3,121 of liquidity". If CoinGecko can't be reached, the payment is refused rather than guessed. Every receipt records the CoinGecko rate used. Calls are made only when someone is paying.
+
+## How Solana Mobile is used
+
+- Built from the official `npx solana-mobile@latest create` **Expo Kit Wallet** template: Expo, React Native, `@solana/kit`, and Mobile Wallet Adapter through `@wallet-ui/react-native-kit`.
+- **Mobile Wallet Adapter**:
+  - Owners sign in by signing a one-time message.
+  - Buyers *sign* payment transactions without sending them. The server checks them, co-signs and submits.
+  - Owners sign refunds.
+  - The app never holds a key.
+- **Phone-to-phone tap.** The seller's phone uses Android Host Card Emulation to act as an NFC Forum Type 4 tag (NDEF AID `D2760000850101`) carrying `https://tillpay-pi.vercel.app/pay/<id>`. The buyer's Till Pay reads it with the same library (`react-native-nfc-kit`). QR and paste-link are always available as fallbacks.
+- Built for the Seeker: the home-screen widget shows today's sales, and the Charge screen keeps the phone awake and speaks the result.
+
+## Security model
+
+- **The seller's wallet and payout choice come from the authenticated shop record.** The buyer, the QR and attendant phones can't change them.
+- **The server signs only what it built.** Before co-signing, it checks that the signed message bytes exactly match its own, that the buyer's ed25519 signature is valid, and that the quote is less than 30 seconds old and unused.
+- **One payment per charge, one refund per receipt.** Enforced atomically with Redis `SET NX` locks. A failed send releases the lock.
+- **Confirmation comes from the chain.** After confirmation, the server reads the transaction back and checks the balance changes before marking the charge paid.
+- **Attendants:**
+  - A single-use pairing code, valid for 10 minutes, gives a device token the owner can revoke.
+  - Attendants can take payments but can't change the shop, change the payout or refund.
+- **No secrets in the app or the repo.** The CoinGecko key, treasury key and Redis credentials live only in Vercel environment variables. See [`server/.env.example`](server/.env.example).
+- **Faucet** is limited to once per wallet per day and 5 per IP per day.
+
+## What is simulated on devnet
+
+- **The treasury stands in for a swap aggregator.** When the buyer pays in a token the seller doesn't want, one atomic transaction moves the buyer's token to the treasury and the payout token from the treasury to the seller. Both happen or neither does. On mainnet this leg would be a real swap route.
+- Test tokens (tUSDC, tSKR, tBONK, tJUP) are devnet mints created by `scripts/setup-devnet.ts`. They are labeled as test tokens in the app and priced from their mainnet counterparts.
+- The treasury pays transaction fees.
+
+## Setup (developers)
+
+```bash
+# server
+cd server && npm install && npm test
+cp .env.example .env.local   # fill in values; never commit
+# devnet mints and treasury (writes .secrets/treasury.json, gitignored)
+cd ../scripts && npm install && npx tsx setup-devnet.ts
+npx tsx e2e-devnet.ts        # real devnet payment + refund
+# app (development build; Expo Go cannot do NFC)
+cd ../app && npm install && npx expo run:android
+```
+
+## Screenshots
+
+_To be added after the first phone run._
+
+## Limitations
+
+- Devnet only. The exchange leg is simulated by the treasury.
+- Android only (Host Card Emulation and the widget are Android features).
+- NFC tapping needs both phones to have NFC switched on. The buyer must have Till Pay installed and open on **Pay**, or Android must route the link to it.
+- Charges are capped at $200 and expire after 15 minutes.
+- CoinGecko Demo plan limits: about 10,000 calls a month.
