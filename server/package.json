@@ -12,14 +12,15 @@
     "@solana-program/system": "^0.16.0",
     "@solana-program/token": "^0.18.0",
     "@solana/kit": "^8.6.0",
+    "@types/node": "^26.6.12",
     "@upstash/redis": "^1.41.1",
     "hono": "^5.0.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
+    "typescript": "^5.9.3",
+    "vercel": "^69.2.0",
     "vitest": "^5.1.2"
   }
 }

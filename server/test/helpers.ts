@@ -13,7 +13,7 @@ import {
 import { TOKEN_PROGRAM_ADDRESS, ASSOCIATED_TOKEN_PROGRAM_ADDRESS } from '@solana-program/token'
 import { SYSTEM_PROGRAM_ADDRESS } from '@solana-program/system'
 
-import { createApp, type Deps } from '../src/app.js'
+import { createApp, type Deps } from '../src/create-app.js'
 import type { PriceSource } from '../src/coingecko.js'
 import { PriceUnavailableError } from '../src/coingecko.js'
 import type { PoolSummary } from '../src/shield.js'

@@ -2,7 +2,7 @@
   "expo": {
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0A0F0B",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -11,7 +11,24 @@
         "android.permission.SYSTEM_ALERT_WINDOW"
       ],
       "package": "com.tillpay.app",
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "tillpay-pi.vercel.app",
+              "pathPrefix": "/pay"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
     },
     "experiments": {
       "reactCompiler": true,
@@ -43,14 +60,77 @@
         }
       ],
       "expo-status-bar",
-      "expo-font"
+      "expo-font",
+      [
+        "react-native-nfc-kit",
+        {
+          "android": {
+            "requireNfcHardware": false,
+            "hce": {
+              "description": "Till Pay payment terminal: lets a buyer tap to get the payment link",
+              "aidGroups": [
+                {
+                  "description": "Till Pay payment link (NFC Forum Type 4 tag)",
+                  "aids": [
+                    "D2760000850101"
+                  ]
+                }
+              ]
+            },
+            "backgroundReading": {
+              "ndef": [
+                {
+                  "scheme": "https",
+                  "host": "tillpay-pi.vercel.app",
+                  "pathPrefix": "/pay"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Till Pay uses the camera to scan payment and pairing QR codes.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#2EE66B"
+        }
+      ],
+      "expo-secure-store",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "TodaySales",
+              "label": "Till Pay: sales today",
+              "description": "Today's sales total and count",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 3,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
     ],
     "scheme": "tillpay",
     "slug": "till-pay",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
     "web": {
       "favicon": "./assets/images/favicon.png",
       "output": "static"
+    },
+    "extra": {
+      "apiUrl": "https://tillpay-pi.vercel.app"
     }
   }
 }

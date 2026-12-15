@@ -10,3 +10,6 @@ node_modules/
 .DS_Store
 TILL_PAY_BUILD.md
 build-*.log
+.secrets/
+*service-account*.json
+google-services.json
