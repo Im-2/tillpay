@@ -26,7 +26,7 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 | App: typecheck and lint | Passing |
 | Real SKR price and Seeker Genesis Token check | **Tested live** against the deployed server (`/skr/market`, `/seeker/status`), read-only on mainnet |
 | NFC tap (HCE emulate + read), push, widget, speech, seller's "Received" screen, refund from the app to a second wallet | **Untested** on real phones (the emulator has no NFC; refunds are tested in the e2e run). See [TESTING.md](TESTING.md) |
-| Signed release APK | See the GitHub release for the file and its signature check. Installing and running it on real hardware is **untested** |
+| Signed release APK (`com.tillpay.app`, arm64-v8a and x86_64) | **Built and signature-verified** (`apksigner`, v2). It installs and starts standalone on the emulator. **Known issue, unresolved:** on the emulator, owner sign-in with Fake Wallet in the release build failed with "Signature did not verify" (a debug build signed in earlier). The cause is not established (Fake Wallet's session handling or a release-only bug). Test sign-in with a real wallet before relying on the APK. Not yet run on real hardware |
 
 ## Test it in 3 minutes
 
@@ -136,11 +136,15 @@ cd ../app && npm install && npx expo run:android
 
 ## Screenshots
 
-Taken on an Android 16 emulator with Fake Wallet, against the live server on devnet.
+Taken on an Android 16 emulator with Fake Wallet, against the live server on devnet. They come from a development build, so the Expo dev-menu button shows at the top right; it is not in the release APK.
 
-| Charge | Pay with any token | 30-second price lock | Receipt |
-|---|---|---|---|
-| <img src="docs/screenshots/charge.png" width="200"> | <img src="docs/screenshots/pay-options.png" width="200"> | <img src="docs/screenshots/price-lock.png" width="200"> | <img src="docs/screenshots/receipt.png" width="200"> |
+| Home | Charge | Waiting for the buyer |
+|---|---|---|
+| <img src="docs/screenshots/home.png" width="220"> | <img src="docs/screenshots/charge.png" width="220"> | <img src="docs/screenshots/waiting.png" width="220"> |
+
+| 30-second lock with the real SKR price | Sales | Settings |
+|---|---|---|
+| <img src="docs/screenshots/price-lock-skr.png" width="220"> | <img src="docs/screenshots/sales.png" width="220"> | <img src="docs/screenshots/settings.png" width="220"> |
 
 ## Limitations
 

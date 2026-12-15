@@ -77,3 +77,6 @@ Write down anything that fails: the step number, what you saw, and a screenshot 
 - **Seeker owner chip:** on a Seeker whose wallet holds the Seeker Genesis Token, Settings and the price-lock screen should show "Seeker owner". The server check is tested live; the chip itself is not seen.
 - **Real SKR panel:** pay with tSKR and confirm the "Real SKR price · mainnet" panel shows (seen on the emulator).
 - **Tab bar:** Home, Sales, Charge, Pay, Settings. Check it on a phone with gesture navigation.
+
+- **Release APK sign-in:** in the emulator, the release build's "Sign in with wallet" with Fake Wallet returned "Signature did not verify" (and "auth_token not valid for signing" on a retry). A debug build signed in earlier with the same code. First thing to check on a real phone with a real wallet; if it fails there, it is a release-only bug in the sign-in path (`app/src/app/(tabs)/shop.tsx`, `server/src/auth.ts`).
+- The APK's version name is 0.0.0 (no `version` in `app.json`). Set `"version": "1.0.0"` before the dApp Store submission.
