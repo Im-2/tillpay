@@ -32,7 +32,8 @@
       "permissions": [
         "android.permission.NFC",
         "android.permission.CAMERA"
-      ]
+      ],
+      "googleServicesFile": "./google-services.json"
     },
     "experiments": {
       "reactCompiler": true,

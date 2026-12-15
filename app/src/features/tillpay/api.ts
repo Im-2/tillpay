@@ -1,4 +1,5 @@
 import Constants from 'expo-constants'
+import { AppState } from 'react-native'
 
 import { getSessionToken } from './session'
 
@@ -16,6 +17,30 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * Android blocks network access for background apps. When a wallet hands control back,
+ * our code can run a moment before this app is in the foreground again, so wait for it.
+ */
+function waitForForeground(timeoutMs = 4000): Promise<void> {
+  if (AppState.currentState === 'active') return Promise.resolve()
+  return new Promise((resolve) => {
+    const timer = setTimeout(done, timeoutMs)
+    const sub = AppState.addEventListener('change', (s) => s === 'active' && done())
+    function done() {
+      clearTimeout(timer)
+      sub.remove()
+      resolve()
+    }
+  })
+}
+
+/** Errors where the request never reached the server, so sending it again is safe. */
+function neverSent(e: unknown) {
+  return /UnknownHost|Unable to resolve host|ConnectException|Failed to connect|ENOTFOUND/i.test(String(e))
+}
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
 export async function api<T>(
   path: string,
   opts: { method?: string; body?: unknown; auth?: boolean; signal?: AbortSignal } = {},
@@ -26,17 +51,26 @@ export async function api<T>(
     const token = getSessionToken()
     if (token) headers.authorization = `Bearer ${token}`
   }
-  let res: Response
-  try {
-    res = await fetch(`${API_URL}${path}`, {
-      method: opts.method ?? (opts.body === undefined ? 'GET' : 'POST'),
-      headers,
-      body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
-      signal: opts.signal,
-    })
-  } catch (e) {
-    if ((e as Error).name === 'AbortError') throw e
-    throw new ApiError(0, 'offline', 'No connection to Till Pay. Check your internet.')
+  let res: Response | undefined
+  for (let attempt = 0; ; attempt++) {
+    await waitForForeground()
+    try {
+      res = await fetch(`${API_URL}${path}`, {
+        method: opts.method ?? (opts.body === undefined ? 'GET' : 'POST'),
+        headers,
+        body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
+        signal: opts.signal,
+      })
+      break
+    } catch (e) {
+      if ((e as Error).name === 'AbortError') throw e
+      if (attempt < 3 && neverSent(e)) {
+        await sleep(400 * (attempt + 1))
+        continue
+      }
+      if (__DEV__) console.warn('[api] fetch failed', `${API_URL}${path}`, String(e))
+      throw new ApiError(0, 'offline', 'No connection to Till Pay. Check your internet.')
+    }
   }
   const json = (await res.json().catch(() => ({}))) as Record<string, unknown>
   if (!res.ok) {
