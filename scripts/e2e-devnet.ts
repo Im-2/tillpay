@@ -36,7 +36,7 @@ const env = Object.fromEntries(
       return readFileSync(resolve(root, 'server/.env.local'), 'utf8')
         .split('\n')
         .filter((l) => /^[A-Z_]+=/.test(l))
-        .map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()])
+        .map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim().replace(/^(["'])(.*)\1$/, '$2')])
     } catch {
       return []
     }

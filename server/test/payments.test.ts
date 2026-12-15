@@ -161,6 +161,10 @@ describe('payment', () => {
     const sub = await s.call('POST', `/quotes/${q.json.quoteId}/submit`, { body: { transaction: await s.signQuote(owner, q.json.transaction) } })
     expect(sub.status).toBe(200)
     expect(sub.json.receipt.received.symbol).toBe('tUSDC')
+    // Nothing to send back to yourself: refused before any transaction is built.
+    const ref = await s.call('POST', `/receipts/${sub.json.receipt.id}/refund`, { token, body: {} })
+    expect(ref.status).toBe(400)
+    expect(ref.json.error).toBe('self_refund')
   })
 
   it('refuses a self-payment that would be a direct transfer to the same wallet', async () => {

@@ -721,6 +721,11 @@ export function createApp(deps: Deps) {
     const r = await kv.get<Receipt>(`receipt:${c.req.param('id')}`)
     if (!r || r.shopId !== shop.id) return fail(404, 'no_receipt', 'Receipt not found.')
     if (r.refund || (await kv.get(`receipt:${r.id}:refund`))) return fail(409, 'already_refunded', 'This sale was already refunded.')
+    // A sale paid from the shop's own wallet has nobody else to pay back: sending
+    // tokens to yourself moves nothing and cannot be verified, so refuse it.
+    if (r.buyer === r.seller) {
+      return fail(400, 'self_refund', 'The buyer was the shop’s own wallet, so there is nothing to send back.')
+    }
     const token = getToken(r.received.symbol)!
     const lifetime = await chain.latestLifetime()
     const tx = await buildRefundTransaction({

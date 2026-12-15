@@ -73,7 +73,10 @@ export default function ReceiptScreen() {
           </Card>
           <Button label="View on Solana Explorer" kind="secondary" onPress={() => void Linking.openURL(r.explorerUrl)} />
           {r.refund && <Button label="View refund on Explorer" kind="ghost" onPress={() => void Linking.openURL(r.refund!.explorerUrl)} />}
-          {session.role === 'owner' && !r.refund && !confirming && (
+          {session.role === 'owner' && !r.refund && r.buyer === r.seller && (
+            <Muted>Paid from the shop’s own wallet, so there is nothing to refund.</Muted>
+          )}
+          {session.role === 'owner' && !r.refund && r.buyer !== r.seller && !confirming && (
             <Button label="Refund" kind="danger" onPress={() => setConfirming(true)} />
           )}
           {confirming && !r.refund && (

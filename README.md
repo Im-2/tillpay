@@ -17,17 +17,18 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 
 | Part | Status |
 |---|---|
-| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 21 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
+| Server: payments, quotes, shield, auth, attendants, refunds, faucet | **Tested:** 23 automated tests, including tampered transaction, expired quote, double pay, double refund, attendant limits and weak-token refusal |
 | Full payment flow on Solana devnet (faucet → sign-in → exchange payment → refund → direct payment) | **Tested:** `scripts/e2e-devnet.ts` sends real devnet transactions, with local keypairs in place of the wallet app |
-| Server deployed at https://tillpay-pi.vercel.app | **Live** (`/health`, `/tokens`). Endpoints that store data need Redis, which is not connected yet |
-| Live CoinGecko prices | **Untested** until the API key is added. The e2e run used fixed test prices and says so |
+| Server deployed at https://tillpay-pi.vercel.app | **Live**, with Upstash Redis (free plan) for charges, quotes, receipts and locks |
+| Live CoinGecko prices | **Tested:** the e2e run and the emulator both quote with live Demo API prices |
+| App on an Android 16 emulator with Fake Wallet: sign-in, shop setup, charge + QR, paste link, test money, live-price quote, 30 s lock, pay, receipt, Sales total, charge expiry | **Tested** against the live server with real devnet transactions |
 | App: typecheck and lint | Passing |
-| NFC tap (HCE emulate + read), Mobile Wallet Adapter signing, push, widget, speech | **Untested** on real phones. See [TESTING.md](TESTING.md) |
+| NFC tap (HCE emulate + read), push, widget, speech, seller's "Received" screen, refund from the app to a second wallet | **Untested** on real phones (the emulator has no NFC; refunds are tested in the e2e run). See [TESTING.md](TESTING.md) |
 | APK | Not yet built |
 
 ## Test it in 3 minutes
 
-> **Untested:** written before the first phone run.
+> Steps 1–7 were run on an Android 16 emulator with Fake Wallet. **Untested** on a real phone, and step 8 is untested on one device.
 
 1. Install the APK from the latest [GitHub release](https://github.com/Im-2/tillpay/releases) on an Android phone. Allow installs from unknown sources.
 2. Install a devnet wallet. On a Seeker, use the built-in Seed Vault Wallet. Anywhere else, install **Fake Wallet**, the Mobile Wallet Adapter test wallet from [solana-mobile/mobile-wallet-adapter](https://github.com/solana-mobile/mobile-wallet-adapter) (`android/fakewallet`), and set it to devnet.
@@ -35,7 +36,7 @@ That was a bank payment app, not crypto. Till Pay is built to prevent this kind 
 4. **Charge:** type `2.50` → **Charge**. The screen shows a QR code and, on NFC phones, "Ready to tap".
 5. **Buyer, one device:** tap **Copy payment link** under the QR. Go to **Pay** → **Paste** → **Open**. With two phones, tap them back to back or scan the QR.
 6. Connect your wallet → **Get test money** (devnet SOL plus test tokens).
-7. Pick any token. On one device you pay from the shop's own wallet, so pick a token the shop does not receive (for example tBONK when the shop receives tUSDC); it goes through the exchange. You have a 30-second price lock. Tap **Pay** and approve in the wallet.
+7. Pick any token. On one device you pay from the shop's own wallet, so pick a token the shop does not receive (for example tBONK when the shop receives tUSDC); it goes through the exchange. You have a 30-second price lock. Tap **Pay** and approve in the wallet. A sale paid from the shop's own wallet can't be refunded (there is nobody else to pay back); to try refunds, pay from a second wallet.
 8. The seller's screen turns green and says "Two dollars fifty received".
 
 ## How Coingecko API is used
@@ -104,7 +105,11 @@ cd ../app && npm install && npx expo run:android
 
 ## Screenshots
 
-_To be added after the first phone run._
+Taken on an Android 16 emulator with Fake Wallet, against the live server on devnet.
+
+| Charge | Pay with any token | 30-second price lock | Receipt |
+|---|---|---|---|
+| <img src="docs/screenshots/charge.png" width="200"> | <img src="docs/screenshots/pay-options.png" width="200"> | <img src="docs/screenshots/price-lock.png" width="200"> | <img src="docs/screenshots/receipt.png" width="200"> |
 
 ## Limitations
 
