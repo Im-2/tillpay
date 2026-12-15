@@ -1,4 +1,4 @@
-import { isBuiltMessageWithComputeBudget } from './tx-guard.js'
+import { isBuiltMessageWithComputeBudget, sendFailureCode, sendFailureMessage } from './tx-guard.js'
 import { aboutPage, privacyPage, termsPage } from './legal.js'
 import { Hono, type Context } from 'hono'
 import {
@@ -637,8 +637,9 @@ export function createApp(deps: Deps) {
         lastValidBlockHeight: BigInt(quote.lastValidBlockHeight),
       })
     } catch (e) {
+      console.error('send_failed', String((e as Error).message).slice(0, 200))
       await kv.del(`charge:${ch.id}:lock`)
-      return fail(502, 'send_failed', `The payment did not go through: ${(e as Error).message}`)
+      return fail(502, sendFailureCode(e), sendFailureMessage('payment', e))
     }
 
     // Speak only once the chain shows the money where it should be.
@@ -782,7 +783,7 @@ export function createApp(deps: Deps) {
       signature = await chain.sendAndConfirm(signed, { blockhash: '' as never, lastValidBlockHeight: BigInt(pending.lastValidBlockHeight) })
     } catch (e) {
       await kv.del(`receipt:${r.id}:refund`)
-      return fail(502, 'send_failed', `The refund did not go through: ${(e as Error).message}`)
+      return fail(502, sendFailureCode(e), sendFailureMessage('refund', e))
     }
     const confirmed = await chain.getConfirmedTx(signature)
     const token = getToken(r.received.symbol)!

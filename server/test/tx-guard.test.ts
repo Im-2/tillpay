@@ -11,7 +11,7 @@ import {
 } from '@solana/kit'
 import { describe, expect, it } from 'vitest'
 
-import { isBuiltMessageWithComputeBudget } from '../src/tx-guard.js'
+import { isBuiltMessageWithComputeBudget, sendFailureCode, sendFailureMessage } from '../src/tx-guard.js'
 
 const CB = address('ComputeBudget111111111111111111111111111111')
 const MEMO = address('Memo4c2pN8afCj432Lb7RMVKi9PbQnnW7ewFFaV3oAH')
@@ -72,5 +72,18 @@ describe('isBuiltMessageWithComputeBudget (wallet-added priority fee, e.g. Phant
   })
   it('refuses removing an original instruction', async () => {
     expect(isBuiltMessageWithComputeBudget(await build(payer, [limit(1)]), built)).toBe(false)
+  })
+})
+
+describe('send failure wording', () => {
+  const expired = new Error('Solana error #-32002; Decode this error by running `npx @solana/errors decode -- -32002 ...`')
+  it('explains an expired blockhash in words', () => {
+    expect(sendFailureCode(expired)).toBe('tx_expired')
+    expect(sendFailureMessage('refund', expired)).toMatch(/took too long to approve/)
+    expect(sendFailureMessage('refund', expired)).not.toMatch(/-32002/)
+  })
+  it('keeps other errors short and labelled', () => {
+    expect(sendFailureCode(new Error('insufficient funds'))).toBe('send_failed')
+    expect(sendFailureMessage('payment', new Error('insufficient funds'))).toBe('The payment did not go through: insufficient funds')
   })
 })

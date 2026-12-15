@@ -53,3 +53,21 @@ export function isBuiltMessageWithComputeBudget(signedBytes: Uint8Array, builtBy
     return false
   }
 }
+
+/**
+ * A Solana transaction is only valid for roughly a minute. If the wallet takes longer to approve,
+ * the node rejects it in simulation (-32002, no logs). Say that in words instead of printing the code.
+ */
+export function sendFailureCode(e: unknown): 'tx_expired' | 'send_failed' {
+  return isExpiredBlockhash(e) ? 'tx_expired' : 'send_failed'
+}
+
+export function sendFailureMessage(kind: 'payment' | 'refund', e: unknown): string {
+  if (isExpiredBlockhash(e)) return `The wallet took too long to approve, so the ${kind} expired. Nothing was moved. Try again.`
+  return `The ${kind} did not go through: ${String((e as Error)?.message ?? e).slice(0, 200)}`
+}
+
+function isExpiredBlockhash(e: unknown): boolean {
+  const msg = String((e as Error)?.message ?? e)
+  return /-32002|blockhash not found|block height exceeded|BlockhashNotFound/i.test(msg)
+}
