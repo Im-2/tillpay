@@ -28,6 +28,10 @@
             "DEFAULT"
           ]
         }
+      ],
+      "permissions": [
+        "android.permission.NFC",
+        "android.permission.CAMERA"
       ]
     },
     "experiments": {
@@ -130,7 +134,16 @@
       "output": "static"
     },
     "extra": {
-      "apiUrl": "https://tillpay-pi.vercel.app"
-    }
+      "apiUrl": "https://tillpay-pi.vercel.app",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "0c239015-bb3e-447e-8044-991f900337e0"
+      }
+    },
+    "owner": "nuelcrypt"
   }
 }

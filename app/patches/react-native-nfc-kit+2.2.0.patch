@@ -1,3 +1,18 @@
+diff --git a/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/results.bin b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/results.bin
+new file mode 100644
+index 0000000..0d259dd
+--- /dev/null
++++ b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/results.bin
+@@ -0,0 +1 @@
++o/classes
+diff --git a/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_dex/classes.dex b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_dex/classes.dex
+new file mode 100644
+index 0000000..11c5215
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_dex/classes.dex differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_global-synthetics/global.globals b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_global-synthetics/global.globals
+new file mode 100644
+index 0000000..cf6ce7d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/.transforms/e314efec97993eb1e96743dffc123e62/transformed/classes/classes_global-synthetics/global.globals differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
 new file mode 100644
 index 0000000..61587cb
@@ -49,6 +64,10 @@ index 0000000..a0b3e6e
 +  "elementType": "File"
 +}
 \ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar
+new file mode 100644
+index 0000000..da2eeeb
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties b/node_modules/react-native-nfc-kit/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
 new file mode 100644
 index 0000000..b4c821b
@@ -86,6 +105,13 @@ index 0000000..9e26dfe
 @@ -0,0 +1 @@
 +{}
 \ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/annotations_typedef_file/debug/extractDebugAnnotations/typedefs.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/annotations_typedef_file/debug/extractDebugAnnotations/typedefs.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar
+new file mode 100644
+index 0000000..1a82416
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
 new file mode 100644
 index 0000000..abaad98
@@ -93,6 +119,10 @@ Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/int
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
 new file mode 100644
 index 0000000..e69de29
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state
+new file mode 100644
+index 0000000..47b5f20
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/react-native-nfc-kit/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
 new file mode 100644
 index 0000000..77dcf37
@@ -127,6 +157,10 @@ index 0000000..e3d6943
 +<?xml version="1.0" encoding="utf-8"?>
 +<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\jniLibs"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\debug\jniLibs"/></dataSet></merger>
 \ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/react-native-nfc-kit_debug.kotlin_module b/node_modules/react-native-nfc-kit/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/react-native-nfc-kit_debug.kotlin_module
+new file mode 100644
+index 0000000..de7795c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/react-native-nfc-kit_debug.kotlin_module differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
 new file mode 100644
 index 0000000..78ac5b8
@@ -167,6 +201,10 @@ index 0000000..881947e
 +17-->C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml:10:53-77
 +18
 +19</manifest>
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-nfc-kit.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-nfc-kit.jar
+new file mode 100644
+index 0000000..bc22e5f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-nfc-kit.jar differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml b/node_modules/react-native-nfc-kit/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
 new file mode 100644
 index 0000000..61587cb
@@ -209,6 +247,10 @@ index 0000000..08f4ebe
 @@ -0,0 +1 @@
 +0 Warning/Error
 \ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar b/node_modules/react-native-nfc-kit/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar
+new file mode 100644
+index 0000000..70094cb
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
 new file mode 100644
 index 0000000..2efbe77
@@ -216,25 +258,391 @@ index 0000000..2efbe77
 +++ b/node_modules/react-native-nfc-kit/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
 @@ -0,0 +1 @@
 +com.nfckit
-diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab
 new file mode 100644
-index 0000000..e3f171f
+index 0000000..b7ba1a0
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream
+new file mode 100644
+index 0000000..e5a9baa
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len
+new file mode 100644
+index 0000000..23a1a92
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.len
+new file mode 100644
+index 0000000..a363176
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at
+new file mode 100644
+index 0000000..9a25190
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i
+new file mode 100644
+index 0000000..0893120
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab
+new file mode 100644
+index 0000000..e476751
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream
+new file mode 100644
+index 0000000..ad41405
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len
+new file mode 100644
+index 0000000..fb4e205
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.len
+new file mode 100644
+index 0000000..c944a8a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at
+new file mode 100644
+index 0000000..b573174
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i
+new file mode 100644
+index 0000000..731eb8f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab
+new file mode 100644
+index 0000000..3bbb887
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream
+new file mode 100644
+index 0000000..ad41405
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len
+new file mode 100644
+index 0000000..fb4e205
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.len
+new file mode 100644
+index 0000000..c944a8a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at
+new file mode 100644
+index 0000000..2e7d29d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i
+new file mode 100644
+index 0000000..731eb8f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab
+new file mode 100644
+index 0000000..aedd8ef
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream
+new file mode 100644
+index 0000000..253c070
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream.len
+new file mode 100644
+index 0000000..64edc34
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.len
+new file mode 100644
+index 0000000..93a595b
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.values.at
+new file mode 100644
+index 0000000..a6ef5db
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i
+new file mode 100644
+index 0000000..a8ee525
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/constants.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab
+new file mode 100644
+index 0000000..0f2a22f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream
+new file mode 100644
+index 0000000..95cb7a7
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len
+new file mode 100644
+index 0000000..75412d9
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.len
+new file mode 100644
+index 0000000..bad0daf
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at
+new file mode 100644
+index 0000000..7180aa2
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i
+new file mode 100644
+index 0000000..8fb573a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab
+new file mode 100644
+index 0000000..881fb86
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream
+new file mode 100644
+index 0000000..6f8e8d8
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream.len
+new file mode 100644
+index 0000000..812d25b
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.len
+new file mode 100644
+index 0000000..01bdaa1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.values.at
+new file mode 100644
+index 0000000..6fcb00a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i
+new file mode 100644
+index 0000000..216130f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/package-parts.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab
+new file mode 100644
+index 0000000..c6bb3ff
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream
+new file mode 100644
+index 0000000..8bedab4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len
+new file mode 100644
+index 0000000..e63d2b3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.len
+new file mode 100644
+index 0000000..b8872cd
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at
+new file mode 100644
+index 0000000..9036b52
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i
+new file mode 100644
+index 0000000..7e2a40c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab
+new file mode 100644
+index 0000000..c37715f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream
+new file mode 100644
+index 0000000..e5a9baa
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len
+new file mode 100644
+index 0000000..23a1a92
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.len
+new file mode 100644
+index 0000000..a363176
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at
+new file mode 100644
+index 0000000..b2e9eac
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i
+new file mode 100644
+index 0000000..0893120
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab
+new file mode 100644
+index 0000000..5b39bd4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream
+new file mode 100644
+index 0000000..51b2395
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream.len
+new file mode 100644
+index 0000000..83f9ac2
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.len
+new file mode 100644
+index 0000000..9e27f73
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at
+new file mode 100644
+index 0000000..ced2099
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i
+new file mode 100644
+index 0000000..4bd472d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab
+new file mode 100644
+index 0000000..7364d45
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream
+new file mode 100644
+index 0000000..928d5c5
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream.len
+new file mode 100644
+index 0000000..003bc0e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.len
+new file mode 100644
+index 0000000..fa606b6
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at
+new file mode 100644
+index 0000000..ba095cf
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i
+new file mode 100644
+index 0000000..a3ddfb4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab
+new file mode 100644
+index 0000000..9153a30
 --- /dev/null
-+++ b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/dirty-sources.txt
-@@ -0,0 +1,12 @@
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\NfcKitHostApduService.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\ReaderMode.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\TagLostWatcher.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\background\ForegroundDispatch.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\tech\TechAdapter.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\HceBridge.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\NfcKitModule.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\reader\TagHandle.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\hce\PollingFrames.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\background\IntentTags.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\Hex.kt
-+C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\java\com\nfckit\NfcException.kt
++++ b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab
+@@ -0,0 +1,2 @@
++12
++0
 \ No newline at end of file
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab
+new file mode 100644
+index 0000000..d78bc57
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream
+new file mode 100644
+index 0000000..e5a9baa
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len
+new file mode 100644
+index 0000000..23a1a92
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.len
+new file mode 100644
+index 0000000..a363176
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at
+new file mode 100644
+index 0000000..09947d1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i
+new file mode 100644
+index 0000000..0893120
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab
+new file mode 100644
+index 0000000..29a71be
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream
+new file mode 100644
+index 0000000..82dcce2
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len
+new file mode 100644
+index 0000000..1ff194f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len
+new file mode 100644
+index 0000000..a363176
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at
+new file mode 100644
+index 0000000..63dcd6d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i
+new file mode 100644
+index 0000000..8452381
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab
+new file mode 100644
+index 0000000..9a665ce
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream
+new file mode 100644
+index 0000000..547fb67
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len
+new file mode 100644
+index 0000000..18682ef
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len
+new file mode 100644
+index 0000000..a046f2f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at
+new file mode 100644
+index 0000000..102cff8
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i
+new file mode 100644
+index 0000000..430c62b
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i.len b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i.len
+new file mode 100644
+index 0000000..131e265
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i.len differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin
+new file mode 100644
+index 0000000..21461de
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin
+new file mode 100644
+index 0000000..4d5dadc
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/outputs/aar/react-native-nfc-kit-debug.aar b/node_modules/react-native-nfc-kit/android/build/outputs/aar/react-native-nfc-kit-debug.aar
+new file mode 100644
+index 0000000..9d05631
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/outputs/aar/react-native-nfc-kit-debug.aar differ
 diff --git a/node_modules/react-native-nfc-kit/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/react-native-nfc-kit/android/build/outputs/logs/manifest-merger-debug-report.txt
 new file mode 100644
 index 0000000..554ec7c
@@ -267,6 +675,494 @@ index 0000000..554ec7c
 +		INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
 +	android:minSdkVersion
 +		INJECTED from C:\Users\hp\tillpay\app\node_modules\react-native-nfc-kit\android\src\main\AndroidManifest.xml
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/META-INF/react-native-nfc-kit_debug.kotlin_module b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/META-INF/react-native-nfc-kit_debug.kotlin_module
+new file mode 100644
+index 0000000..de7795c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/META-INF/react-native-nfc-kit_debug.kotlin_module differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/HceOptions.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/HceOptions.class
+new file mode 100644
+index 0000000..93a7cf7
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/HceOptions.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/Hex.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/Hex.class
+new file mode 100644
+index 0000000..97202ed
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/Hex.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcErrorCode.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcErrorCode.class
+new file mode 100644
+index 0000000..4b729da
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcErrorCode.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException$Companion.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException$Companion.class
+new file mode 100644
+index 0000000..d3057ca
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException$Companion.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException.class
+new file mode 100644
+index 0000000..4c945e3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcException.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$adapterStateReceiver$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$adapterStateReceiver$1.class
+new file mode 100644
+index 0000000..d4daa67
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$adapterStateReceiver$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$11$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$11$1.class
+new file mode 100644
+index 0000000..b084626
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$11$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$12$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$12$1.class
+new file mode 100644
+index 0000000..79b689c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$12$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$13$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$13$1.class
+new file mode 100644
+index 0000000..48f5d4c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$13$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$14$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$14$1.class
+new file mode 100644
+index 0000000..6b4464d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$14$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$15$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$15$1.class
+new file mode 100644
+index 0000000..9b565d5
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$15$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$16$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$16$1.class
+new file mode 100644
+index 0000000..56cc50d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$16$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$17$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$17$1.class
+new file mode 100644
+index 0000000..7a49090
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$17$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$18$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$18$1.class
+new file mode 100644
+index 0000000..9bd9264
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$18$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$19$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$19$1.class
+new file mode 100644
+index 0000000..5b2c568
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$19$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$20$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$20$1.class
+new file mode 100644
+index 0000000..43c9bff
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$20$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$26$3.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$26$3.class
+new file mode 100644
+index 0000000..86e2226
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$26$3.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$34$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$34$1.class
+new file mode 100644
+index 0000000..b57ee84
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$34$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$1.class
+new file mode 100644
+index 0000000..9cb8ac0
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$2.class
+new file mode 100644
+index 0000000..e68d23e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$8$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$9$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$9$1.class
+new file mode 100644
+index 0000000..b596328
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$1$9$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$1.class
+new file mode 100644
+index 0000000..3bea3e3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$10.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$10.class
+new file mode 100644
+index 0000000..fa49971
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$10.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$11.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$11.class
+new file mode 100644
+index 0000000..dcb7274
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$11.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$12.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$12.class
+new file mode 100644
+index 0000000..f0cafc6
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$12.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$13.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$13.class
+new file mode 100644
+index 0000000..760e14e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$13.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$14.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$14.class
+new file mode 100644
+index 0000000..58c505e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$14.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$15.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$15.class
+new file mode 100644
+index 0000000..7662993
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$15.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$16.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$16.class
+new file mode 100644
+index 0000000..8543d0d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$16.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$17.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$17.class
+new file mode 100644
+index 0000000..f7621de
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$17.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$18.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$18.class
+new file mode 100644
+index 0000000..9a88ca7
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$18.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$2.class
+new file mode 100644
+index 0000000..8da01b1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$3.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$3.class
+new file mode 100644
+index 0000000..6766bca
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$3.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$4.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$4.class
+new file mode 100644
+index 0000000..a007d8e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$4.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$5.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$5.class
+new file mode 100644
+index 0000000..4e36e80
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$5.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$6.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$6.class
+new file mode 100644
+index 0000000..7d21d12
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$6.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$7.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$7.class
+new file mode 100644
+index 0000000..c3e3367
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$7.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$8.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$8.class
+new file mode 100644
+index 0000000..5efc327
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$8.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$9.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$9.class
+new file mode 100644
+index 0000000..9a9e1f1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunction$9.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$1.class
+new file mode 100644
+index 0000000..f76819a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$10.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$10.class
+new file mode 100644
+index 0000000..a56cf2a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$10.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$11.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$11.class
+new file mode 100644
+index 0000000..28d3ba9
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$11.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$2.class
+new file mode 100644
+index 0000000..5a8744c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$3.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$3.class
+new file mode 100644
+index 0000000..dde8073
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$3.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$4.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$4.class
+new file mode 100644
+index 0000000..861870c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$4.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$5.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$5.class
+new file mode 100644
+index 0000000..cdcd382
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$5.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$6.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$6.class
+new file mode 100644
+index 0000000..8b87990
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$6.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$7.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$7.class
+new file mode 100644
+index 0000000..cd0020e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$7.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$8.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$8.class
+new file mode 100644
+index 0000000..63445d5
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$8.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$9.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$9.class
+new file mode 100644
+index 0000000..7627901
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$AsyncFunctionWithoutArgs$9.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$1.class
+new file mode 100644
+index 0000000..cfae1e8
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$2.class
+new file mode 100644
+index 0000000..b235cb0
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Constant$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$1.class
+new file mode 100644
+index 0000000..1e0dfb6
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$10.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$10.class
+new file mode 100644
+index 0000000..7237dc8
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$10.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$11.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$11.class
+new file mode 100644
+index 0000000..b28ffe4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$11.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$12.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$12.class
+new file mode 100644
+index 0000000..8bbe7d9
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$12.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$13.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$13.class
+new file mode 100644
+index 0000000..03cc2e9
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$13.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$14.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$14.class
+new file mode 100644
+index 0000000..9a33666
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$14.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$15.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$15.class
+new file mode 100644
+index 0000000..daab4b3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$15.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$16.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$16.class
+new file mode 100644
+index 0000000..9980eef
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$16.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$17.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$17.class
+new file mode 100644
+index 0000000..2d3f4d3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$17.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$18.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$18.class
+new file mode 100644
+index 0000000..4d43c4a
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$18.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$19.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$19.class
+new file mode 100644
+index 0000000..bbf7f05
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$19.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$2.class
+new file mode 100644
+index 0000000..4344704
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$20.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$20.class
+new file mode 100644
+index 0000000..0b81e28
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$20.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$21.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$21.class
+new file mode 100644
+index 0000000..e939974
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$21.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$22.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$22.class
+new file mode 100644
+index 0000000..2a2c490
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$22.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$23.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$23.class
+new file mode 100644
+index 0000000..c73f397
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$23.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$24.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$24.class
+new file mode 100644
+index 0000000..0bf3a2f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$24.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$25.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$25.class
+new file mode 100644
+index 0000000..9e2a6fc
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$25.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$26.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$26.class
+new file mode 100644
+index 0000000..0956598
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$26.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$27.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$27.class
+new file mode 100644
+index 0000000..f98f020
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$27.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$28.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$28.class
+new file mode 100644
+index 0000000..5034f5b
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$28.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$29.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$29.class
+new file mode 100644
+index 0000000..bd7290f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$29.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$3.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$3.class
+new file mode 100644
+index 0000000..8ab6187
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$3.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$30.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$30.class
+new file mode 100644
+index 0000000..3370283
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$30.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$4.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$4.class
+new file mode 100644
+index 0000000..a2d2cb9
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$4.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$5.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$5.class
+new file mode 100644
+index 0000000..d85a26e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$5.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$6.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$6.class
+new file mode 100644
+index 0000000..ba116af
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$6.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$7.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$7.class
+new file mode 100644
+index 0000000..7fce6e4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$7.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$8.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$8.class
+new file mode 100644
+index 0000000..45a181b
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$8.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$9.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$9.class
+new file mode 100644
+index 0000000..9f21fc3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$Coroutine$9.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityDestroys$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityDestroys$1.class
+new file mode 100644
+index 0000000..1d8681d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityDestroys$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersBackground$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersBackground$1.class
+new file mode 100644
+index 0000000..21ec1fe
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersBackground$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersForeground$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersForeground$1.class
+new file mode 100644
+index 0000000..e5fb651
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnActivityEntersForeground$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnCreate$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnCreate$1.class
+new file mode 100644
+index 0000000..de93f9f
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnCreate$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnDestroy$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnDestroy$1.class
+new file mode 100644
+index 0000000..3639e77
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnDestroy$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnNewIntent$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnNewIntent$1.class
+new file mode 100644
+index 0000000..719503e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$definition$lambda$47$$inlined$OnNewIntent$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$onTagIo$2.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$onTagIo$2.class
+new file mode 100644
+index 0000000..56fc58e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$onTagIo$2.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$releaseLostHandle$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$releaseLostHandle$1.class
+new file mode 100644
+index 0000000..ddb38e0
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule$releaseLostHandle$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule.class
+new file mode 100644
+index 0000000..a480f27
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModule.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModuleKt.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModuleKt.class
+new file mode 100644
+index 0000000..3ad5fdf
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/NfcKitModuleKt.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/PollingLoopFilterOptions.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/PollingLoopFilterOptions.class
+new file mode 100644
+index 0000000..243c9df
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/PollingLoopFilterOptions.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/ReaderSession.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/ReaderSession.class
+new file mode 100644
+index 0000000..d7c48d5
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/ReaderSession.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/SessionOptions.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/SessionOptions.class
+new file mode 100644
+index 0000000..8ee4a6c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/SessionOptions.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/DispatchedTag.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/DispatchedTag.class
+new file mode 100644
+index 0000000..26058c6
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/DispatchedTag.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch$Companion.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch$Companion.class
+new file mode 100644
+index 0000000..645550d
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch$Companion.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch.class
+new file mode 100644
+index 0000000..3281d29
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/ForegroundDispatch.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/IntentTags.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/IntentTags.class
+new file mode 100644
+index 0000000..76743c6
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/background/IntentTags.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$Host.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$Host.class
+new file mode 100644
+index 0000000..e42be77
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$Host.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$PendingCommand.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$PendingCommand.class
+new file mode 100644
+index 0000000..4097b30
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge$PendingCommand.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge.class
+new file mode 100644
+index 0000000..52efa59
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/HceBridge.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService$Companion.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService$Companion.class
+new file mode 100644
+index 0000000..013eaf1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService$Companion.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService.class
+new file mode 100644
+index 0000000..35da2a3
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/NfcKitHostApduService.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/PollingFrames.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/PollingFrames.class
+new file mode 100644
+index 0000000..3d73a22
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/hce/PollingFrames.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NdefStatusResult.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NdefStatusResult.class
+new file mode 100644
+index 0000000..54761ba
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NdefStatusResult.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NfcKitReaderCallback.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NfcKitReaderCallback.class
+new file mode 100644
+index 0000000..0b59c89
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/NfcKitReaderCallback.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController$Companion.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController$Companion.class
+new file mode 100644
+index 0000000..0f29035
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController$Companion.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController.class
+new file mode 100644
+index 0000000..a975a0c
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderModeController.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderOptions.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderOptions.class
+new file mode 100644
+index 0000000..a0f28ac
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/ReaderOptions.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagHandle.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagHandle.class
+new file mode 100644
+index 0000000..fe8c4d1
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagHandle.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagIo.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagIo.class
+new file mode 100644
+index 0000000..9b3e3cb
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagIo.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Companion.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Companion.class
+new file mode 100644
+index 0000000..028d2c4
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Companion.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Watch.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Watch.class
+new file mode 100644
+index 0000000..b504251
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$Watch.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1$present$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1$present$1.class
+new file mode 100644
+index 0000000..a0485e8
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1$present$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1.class
+new file mode 100644
+index 0000000..efc4a86
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher$watch$1.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher.class
+new file mode 100644
+index 0000000..7475f1e
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcher.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcherKt.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcherKt.class
+new file mode 100644
+index 0000000..6d2f215
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/reader/TagLostWatcherKt.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechAdapter.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechAdapter.class
+new file mode 100644
+index 0000000..aa3bb31
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechAdapter.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechDescription.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechDescription.class
+new file mode 100644
+index 0000000..d93f1fa
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechDescription.class differ
+diff --git a/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechRegistry.class b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechRegistry.class
+new file mode 100644
+index 0000000..3875093
+Binary files /dev/null and b/node_modules/react-native-nfc-kit/android/build/tmp/kotlin-classes/debug/com/nfckit/tech/TechRegistry.class differ
 diff --git a/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt b/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt
 index 61484f3..ea586a4 100644
 --- a/node_modules/react-native-nfc-kit/android/src/main/java/com/nfckit/reader/TagLostWatcher.kt
