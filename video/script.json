@@ -1,0 +1,102 @@
+{
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "In September, a man walked into a jewellery shop in Muvattupuzha, in Kerala. He held up his phone. It said payment successful. The shop owner handed over silver ornaments worth sixteen thousand rupees. The money never arrived. He only found out days later, when he checked his account. And he's not alone. Shopkeepers in India, Singapore and the UK have been caught the same way. Because a payment screen proves nothing. It's the buyer's screen, and anyone can fake it. The problem isn't the shop. It's where the proof lives.",
+   "sentences": [
+    "In September, a man walked into a jewellery shop in Muvattupuzha, in Kerala.",
+    "He held up his phone.",
+    "It said payment successful.",
+    "The shop owner handed over silver ornaments worth sixteen thousand rupees.",
+    "The money never arrived.",
+    "He only found out days later, when he checked his account.",
+    "And he's not alone.",
+    "Shopkeepers in India, Singapore and the UK have been caught the same way.",
+    "Because a payment screen proves nothing.",
+    "It's the buyer's screen, and anyone can fake it.",
+    "The problem isn't the shop.",
+    "It's where the proof lives."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "So we built Till Pay. The proof lives on the seller's own phone.",
+   "sentences": [
+    "So we built Till Pay.",
+    "The proof lives on the seller's own phone."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "The seller types a price, in dollars, euros, pounds, rupees or naira. Their phone becomes the till.",
+   "sentences": [
+    "The seller types a price, in dollars, euros, pounds, rupees or naira.",
+    "Their phone becomes the till."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s4",
+   "text": "On a Seeker phone, the buyer just taps. The seller's phone carries the payment request and the buyer's phone reads it. A QR code and a payment link work as backups.",
+   "sentences": [
+    "On a Seeker phone, the buyer just taps.",
+    "The seller's phone carries the payment request and the buyer's phone reads it.",
+    "A QR code and a payment link work as backups."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s5",
+   "text": "The buyer sees every token they hold, priced live from CoinGecko. The price is locked for thirty seconds. They approve in their wallet. And the seller's phone only says received once Solana confirms the money.",
+   "sentences": [
+    "The buyer sees every token they hold, priced live from CoinGecko.",
+    "The price is locked for thirty seconds.",
+    "They approve in their wallet.",
+    "And the seller's phone only says received once Solana confirms the money."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s6",
+   "text": "The buyer pays with any token. The seller chooses what to receive: USDC, SOL, SKR, or exactly what was sent.",
+   "sentences": [
+    "The buyer pays with any token.",
+    "The seller chooses what to receive: USDC, SOL, SKR, or exactly what was sent."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s7",
+   "text": "Every sale gets a receipt with the token, the rate and a link to the chain. The owner can refund a sale once, and only the owner can. Staff can take payments on their own phones, but the money always goes straight to the owner, who is notified of every sale. Today's sales sit in a widget on the home screen. And on Seeker, the real SKR price and a Seeker owner badge.",
+   "sentences": [
+    "Every sale gets a receipt with the token, the rate and a link to the chain.",
+    "The owner can refund a sale once, and only the owner can.",
+    "Staff can take payments on their own phones, but the money always goes straight to the owner, who is notified of every sale.",
+    "Today's sales sit in a widget on the home screen.",
+    "And on Seeker, the real SKR price and a Seeker owner badge."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s8",
+   "text": "CoinGecko powers the prices and the liquidity checks. Solana Mobile's wallet adapter signs everything. And our server checks every transaction before it signs.",
+   "sentences": [
+    "CoinGecko powers the prices and the liquidity checks.",
+    "Solana Mobile's wallet adapter signs everything.",
+    "And our server checks every transaction before it signs."
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "s9",
+   "text": "Till Pay. The proof lives on the seller's phone.",
+   "sentences": [
+    "Till Pay.",
+    "The proof lives on the seller's phone."
+   ],
+   "gap": 0.3
+  }
+ ]
+}

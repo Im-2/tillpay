@@ -1,0 +1,2221 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "length": 44.89999999999999,
+   "sentences": [
+    {
+     "text": "In September, a man walked into a jewellery shop in Muvattupuzha, in Kerala.",
+     "file": "audio/s1_0.mp3",
+     "start": 0.8,
+     "dur": 5.12,
+     "words": [
+      {
+       "w": "In",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "September,",
+       "s": 0.24,
+       "e": 1.12
+      },
+      {
+       "w": "a",
+       "s": 1.2,
+       "e": 1.28
+      },
+      {
+       "w": "man",
+       "s": 1.36,
+       "e": 1.6
+      },
+      {
+       "w": "walked",
+       "s": 1.68,
+       "e": 1.92
+      },
+      {
+       "w": "into",
+       "s": 2.04,
+       "e": 2.16
+      },
+      {
+       "w": "a",
+       "s": 2.24,
+       "e": 2.32
+      },
+      {
+       "w": "jewellery",
+       "s": 2.36,
+       "e": 2.72
+      },
+      {
+       "w": "shop",
+       "s": 2.8,
+       "e": 3.12
+      },
+      {
+       "w": "in",
+       "s": 3.2,
+       "e": 3.28
+      },
+      {
+       "w": "Muvattupuzha,",
+       "s": 3.36,
+       "e": 4.24
+      },
+      {
+       "w": "in",
+       "s": 4.28,
+       "e": 4.32
+      },
+      {
+       "w": "Kerala.",
+       "s": 4.48,
+       "e": 5.12
+      }
+     ]
+    },
+    {
+     "text": "He held up his phone.",
+     "file": "audio/s1_1.mp3",
+     "start": 6.22,
+     "dur": 1.84,
+     "words": [
+      {
+       "w": "He",
+       "s": 0,
+       "e": 0.24
+      },
+      {
+       "w": "held",
+       "s": 0.36,
+       "e": 0.48
+      },
+      {
+       "w": "up",
+       "s": 0.56,
+       "e": 0.64
+      },
+      {
+       "w": "his",
+       "s": 0.76,
+       "e": 0.88
+      },
+      {
+       "w": "phone.",
+       "s": 0.96,
+       "e": 1.92
+      }
+     ]
+    },
+    {
+     "text": "It said payment successful.",
+     "file": "audio/s1_2.mp3",
+     "start": 8.36,
+     "dur": 2.48,
+     "words": [
+      {
+       "w": "It",
+       "s": 0,
+       "e": 0.24
+      },
+      {
+       "w": "said",
+       "s": 0.48,
+       "e": 0.72
+      },
+      {
+       "w": "payment",
+       "s": 0.96,
+       "e": 1.2
+      },
+      {
+       "w": "successful.",
+       "s": 1.28,
+       "e": 2.56
+      }
+     ]
+    },
+    {
+     "text": "The shop owner handed over silver ornaments worth sixteen thousand rupees.",
+     "file": "audio/s1_3.mp3",
+     "start": 11.139999999999999,
+     "dur": 5.6,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "shop",
+       "s": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "owner",
+       "s": 0.56,
+       "e": 0.88
+      },
+      {
+       "w": "handed",
+       "s": 0.96,
+       "e": 1.28
+      },
+      {
+       "w": "over",
+       "s": 1.36,
+       "e": 1.68
+      },
+      {
+       "w": "silver",
+       "s": 1.76,
+       "e": 2.16
+      },
+      {
+       "w": "ornaments",
+       "s": 2.24,
+       "e": 2.8
+      },
+      {
+       "w": "worth",
+       "s": 2.88,
+       "e": 3.2
+      },
+      {
+       "w": "sixteen",
+       "s": 3.28,
+       "e": 3.92
+      },
+      {
+       "w": "thousand",
+       "s": 4,
+       "e": 4.48
+      },
+      {
+       "w": "rupees.",
+       "s": 4.56,
+       "e": 5.68
+      }
+     ]
+    },
+    {
+     "text": "The money never arrived.",
+     "file": "audio/s1_4.mp3",
+     "start": 17.04,
+     "dur": 2.24,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "money",
+       "s": 0.24,
+       "e": 0.64
+      },
+      {
+       "w": "never",
+       "s": 0.72,
+       "e": 1.04
+      },
+      {
+       "w": "arrived.",
+       "s": 1.12,
+       "e": 2.24
+      }
+     ]
+    },
+    {
+     "text": "He only found out days later, when he checked his account.",
+     "file": "audio/s1_5.mp3",
+     "start": 19.58,
+     "dur": 4,
+     "words": [
+      {
+       "w": "He",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "only",
+       "s": 0.24,
+       "e": 0.56
+      },
+      {
+       "w": "found",
+       "s": 0.64,
+       "e": 0.88
+      },
+      {
+       "w": "out",
+       "s": 0.96,
+       "e": 1.2
+      },
+      {
+       "w": "days",
+       "s": 1.28,
+       "e": 1.6
+      },
+      {
+       "w": "later,",
+       "s": 1.68,
+       "e": 2.293
+      },
+      {
+       "w": "when",
+       "s": 2.347,
+       "e": 2.4
+      },
+      {
+       "w": "he",
+       "s": 2.48,
+       "e": 2.56
+      },
+      {
+       "w": "checked",
+       "s": 2.68,
+       "e": 2.8
+      },
+      {
+       "w": "his",
+       "s": 2.88,
+       "e": 2.96
+      },
+      {
+       "w": "account.",
+       "s": 3.48,
+       "e": 4.08
+      }
+     ]
+    },
+    {
+     "text": "And he's not alone.",
+     "file": "audio/s1_6.mp3",
+     "start": 23.88,
+     "dur": 1.84,
+     "words": [
+      {
+       "w": "And",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "he's",
+       "s": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "not",
+       "s": 0.56,
+       "e": 0.72
+      },
+      {
+       "w": "alone.",
+       "s": 0.8,
+       "e": 1.84
+      }
+     ]
+    },
+    {
+     "text": "Shopkeepers in India, Singapore and the UK have been caught the same way.",
+     "file": "audio/s1_7.mp3",
+     "start": 26.02,
+     "dur": 5.84,
+     "words": [
+      {
+       "w": "Shopkeepers",
+       "s": 0,
+       "e": 0.72
+      },
+      {
+       "w": "in",
+       "s": 0.8,
+       "e": 0.96
+      },
+      {
+       "w": "India,",
+       "s": 1.04,
+       "e": 1.68
+      },
+      {
+       "w": "Singapore",
+       "s": 1.76,
+       "e": 2.4
+      },
+      {
+       "w": "and",
+       "s": 2.48,
+       "e": 2.64
+      },
+      {
+       "w": "the",
+       "s": 2.72,
+       "e": 2.8
+      },
+      {
+       "w": "UK",
+       "s": 2.88,
+       "e": 3.6
+      },
+      {
+       "w": "have",
+       "s": 3.68,
+       "e": 3.76
+      },
+      {
+       "w": "been",
+       "s": 3.84,
+       "e": 4
+      },
+      {
+       "w": "caught",
+       "s": 4.08,
+       "e": 4.32
+      },
+      {
+       "w": "the",
+       "s": 4.44,
+       "e": 4.56
+      },
+      {
+       "w": "same",
+       "s": 4.72,
+       "e": 4.88
+      },
+      {
+       "w": "way.",
+       "s": 4.96,
+       "e": 5.92
+      }
+     ]
+    },
+    {
+     "text": "Because a payment screen proves nothing.",
+     "file": "audio/s1_8.mp3",
+     "start": 32.16,
+     "dur": 2.96,
+     "words": [
+      {
+       "w": "Because",
+       "s": 0,
+       "e": 0.32
+      },
+      {
+       "w": "a",
+       "s": 0.4,
+       "e": 0.48
+      },
+      {
+       "w": "payment",
+       "s": 0.68,
+       "e": 0.88
+      },
+      {
+       "w": "screen",
+       "s": 0.96,
+       "e": 1.36
+      },
+      {
+       "w": "proves",
+       "s": 1.44,
+       "e": 1.92
+      },
+      {
+       "w": "nothing.",
+       "s": 2,
+       "e": 3.04
+      }
+     ]
+    },
+    {
+     "text": "It's the buyer's screen, and anyone can fake it.",
+     "file": "audio/s1_9.mp3",
+     "start": 35.419999999999995,
+     "dur": 3.84,
+     "words": [
+      {
+       "w": "It's",
+       "s": 0,
+       "e": 0.24
+      },
+      {
+       "w": "the",
+       "s": 0.32,
+       "e": 0.4
+      },
+      {
+       "w": "buyer's",
+       "s": 0.48,
+       "e": 0.88
+      },
+      {
+       "w": "screen,",
+       "s": 0.96,
+       "e": 1.72
+      },
+      {
+       "w": "and",
+       "s": 1.76,
+       "e": 2
+      },
+      {
+       "w": "anyone",
+       "s": 2.08,
+       "e": 2.56
+      },
+      {
+       "w": "can",
+       "s": 2.68,
+       "e": 2.8
+      },
+      {
+       "w": "fake",
+       "s": 2.88,
+       "e": 3.04
+      },
+      {
+       "w": "it.",
+       "s": 3.12,
+       "e": 3.92
+      }
+     ]
+    },
+    {
+     "text": "The problem isn't the shop.",
+     "file": "audio/s1_10.mp3",
+     "start": 39.559999999999995,
+     "dur": 2.24,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "problem",
+       "s": 0.24,
+       "e": 0.72
+      },
+      {
+       "w": "isn't",
+       "s": 0.88,
+       "e": 1.12
+      },
+      {
+       "w": "the",
+       "s": 1.2,
+       "e": 1.28
+      },
+      {
+       "w": "shop.",
+       "s": 1.36,
+       "e": 2.24
+      }
+     ]
+    },
+    {
+     "text": "It's where the proof lives.",
+     "file": "audio/s1_11.mp3",
+     "start": 42.099999999999994,
+     "dur": 2,
+     "words": [
+      {
+       "w": "It's",
+       "s": 0,
+       "e": 0.2
+      },
+      {
+       "w": "where",
+       "s": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "the",
+       "s": 0.56,
+       "e": 0.72
+      },
+      {
+       "w": "proof",
+       "s": 0.92,
+       "e": 1.12
+      },
+      {
+       "w": "lives.",
+       "s": 1.2,
+       "e": 2.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 44.89999999999999,
+   "length": 6.199999999999999,
+   "sentences": [
+    {
+     "text": "So we built Till Pay.",
+     "file": "audio/s2_0.mp3",
+     "start": 0.5,
+     "dur": 1.92,
+     "words": [
+      {
+       "w": "So",
+       "s": 0,
+       "e": 0.4
+      },
+      {
+       "w": "we",
+       "s": 0.64,
+       "e": 0.88
+      },
+      {
+       "w": "built",
+       "s": 1,
+       "e": 1.12
+      },
+      {
+       "w": "Till",
+       "s": 1.2,
+       "e": 1.36
+      },
+      {
+       "w": "Pay.",
+       "s": 1.44,
+       "e": 1.92
+      }
+     ]
+    },
+    {
+     "text": "The proof lives on the seller's own phone.",
+     "file": "audio/s2_1.mp3",
+     "start": 2.7199999999999998,
+     "dur": 2.88,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "proof",
+       "s": 0.24,
+       "e": 0.56
+      },
+      {
+       "w": "lives",
+       "s": 0.64,
+       "e": 0.96
+      },
+      {
+       "w": "on",
+       "s": 1.04,
+       "e": 1.12
+      },
+      {
+       "w": "the",
+       "s": 1.2,
+       "e": 1.28
+      },
+      {
+       "w": "seller's",
+       "s": 1.44,
+       "e": 1.76
+      },
+      {
+       "w": "own",
+       "s": 1.84,
+       "e": 2.08
+      },
+      {
+       "w": "phone.",
+       "s": 2.16,
+       "e": 2.96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 51.099999999999994,
+   "length": 8.879999999999999,
+   "sentences": [
+    {
+     "text": "The seller types a price, in dollars, euros, pounds, rupees or naira.",
+     "file": "audio/s3_0.mp3",
+     "start": 0.4,
+     "dur": 5.68,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "seller",
+       "s": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "types",
+       "s": 0.56,
+       "e": 0.8
+      },
+      {
+       "w": "a",
+       "s": 0.88,
+       "e": 0.96
+      },
+      {
+       "w": "price,",
+       "s": 1.2,
+       "e": 1.68
+      },
+      {
+       "w": "in",
+       "s": 1.76,
+       "e": 1.84
+      },
+      {
+       "w": "dollars,",
+       "s": 1.92,
+       "e": 2.64
+      },
+      {
+       "w": "euros,",
+       "s": 2.72,
+       "e": 3.44
+      },
+      {
+       "w": "pounds,",
+       "s": 3.48,
+       "e": 4.16
+      },
+      {
+       "w": "rupees",
+       "s": 4.28,
+       "e": 4.72
+      },
+      {
+       "w": "or",
+       "s": 4.88,
+       "e": 4.96
+      },
+      {
+       "w": "naira.",
+       "s": 5.04,
+       "e": 5.68
+      }
+     ]
+    },
+    {
+     "text": "Their phone becomes the till.",
+     "file": "audio/s3_1.mp3",
+     "start": 6.38,
+     "dur": 2,
+     "words": [
+      {
+       "w": "Their",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "phone",
+       "s": 0.32,
+       "e": 0.64
+      },
+      {
+       "w": "becomes",
+       "s": 0.72,
+       "e": 1.2
+      },
+      {
+       "w": "the",
+       "s": 1.24,
+       "e": 1.28
+      },
+      {
+       "w": "till.",
+       "s": 1.36,
+       "e": 2.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 59.97999999999999,
+   "length": 13.2,
+   "sentences": [
+    {
+     "text": "On a Seeker phone, the buyer just taps.",
+     "file": "audio/s4_0.mp3",
+     "start": 0.4,
+     "dur": 2.96,
+     "words": [
+      {
+       "w": "On",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "a",
+       "s": 0.213,
+       "e": 0.267
+      },
+      {
+       "w": "Seeker",
+       "s": 0.32,
+       "e": 0.64
+      },
+      {
+       "w": "phone,",
+       "s": 0.72,
+       "e": 1.36
+      },
+      {
+       "w": "the",
+       "s": 1.4,
+       "e": 1.44
+      },
+      {
+       "w": "buyer",
+       "s": 1.52,
+       "e": 1.84
+      },
+      {
+       "w": "just",
+       "s": 2,
+       "e": 2.24
+      },
+      {
+       "w": "taps.",
+       "s": 2.28,
+       "e": 2.96
+      }
+     ]
+    },
+    {
+     "text": "The seller's phone carries the payment request and the buyer's phone reads it.",
+     "file": "audio/s4_1.mp3",
+     "start": 3.6599999999999997,
+     "dur": 4.96,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "seller's",
+       "s": 0.24,
+       "e": 0.64
+      },
+      {
+       "w": "phone",
+       "s": 0.84,
+       "e": 1.04
+      },
+      {
+       "w": "carries",
+       "s": 1.12,
+       "e": 1.44
+      },
+      {
+       "w": "the",
+       "s": 1.52,
+       "e": 1.6
+      },
+      {
+       "w": "payment",
+       "s": 1.76,
+       "e": 1.92
+      },
+      {
+       "w": "request",
+       "s": 2,
+       "e": 2.8
+      },
+      {
+       "w": "and",
+       "s": 2.84,
+       "e": 2.88
+      },
+      {
+       "w": "the",
+       "s": 2.96,
+       "e": 3.04
+      },
+      {
+       "w": "buyer's",
+       "s": 3.12,
+       "e": 3.52
+      },
+      {
+       "w": "phone",
+       "s": 3.68,
+       "e": 3.84
+      },
+      {
+       "w": "reads",
+       "s": 3.92,
+       "e": 4.16
+      },
+      {
+       "w": "it.",
+       "s": 4.24,
+       "e": 5.04
+      }
+     ]
+    },
+    {
+     "text": "A QR code and a payment link work as backups.",
+     "file": "audio/s4_2.mp3",
+     "start": 8.92,
+     "dur": 3.68,
+     "words": [
+      {
+       "w": "A",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "QR",
+       "s": 0.16,
+       "e": 0.56
+      },
+      {
+       "w": "code",
+       "s": 0.64,
+       "e": 0.96
+      },
+      {
+       "w": "and",
+       "s": 1.04,
+       "e": 1.2
+      },
+      {
+       "w": "a",
+       "s": 1.253,
+       "e": 1.307
+      },
+      {
+       "w": "payment",
+       "s": 1.36,
+       "e": 1.68
+      },
+      {
+       "w": "link",
+       "s": 1.76,
+       "e": 2.16
+      },
+      {
+       "w": "work",
+       "s": 2.24,
+       "e": 2.4
+      },
+      {
+       "w": "as",
+       "s": 2.48,
+       "e": 2.64
+      },
+      {
+       "w": "backups.",
+       "s": 2.8,
+       "e": 3.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 73.17999999999999,
+   "length": 16.779999999999998,
+   "sentences": [
+    {
+     "text": "The buyer sees every token they hold, priced live from CoinGecko.",
+     "file": "audio/s5_0.mp3",
+     "start": 0.4,
+     "dur": 4.72,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "buyer",
+       "s": 0.36,
+       "e": 0.56
+      },
+      {
+       "w": "sees",
+       "s": 0.64,
+       "e": 1.04
+      },
+      {
+       "w": "every",
+       "s": 1.2,
+       "e": 1.36
+      },
+      {
+       "w": "token",
+       "s": 1.44,
+       "e": 1.76
+      },
+      {
+       "w": "they",
+       "s": 1.88,
+       "e": 2
+      },
+      {
+       "w": "hold,",
+       "s": 2.16,
+       "e": 2.56
+      },
+      {
+       "w": "priced",
+       "s": 2.64,
+       "e": 2.96
+      },
+      {
+       "w": "live",
+       "s": 3.12,
+       "e": 3.52
+      },
+      {
+       "w": "from",
+       "s": 3.6,
+       "e": 3.68
+      },
+      {
+       "w": "CoinGecko.",
+       "s": 3.76,
+       "e": 4.72
+      }
+     ]
+    },
+    {
+     "text": "The price is locked for thirty seconds.",
+     "file": "audio/s5_1.mp3",
+     "start": 5.42,
+     "dur": 2.96,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "price",
+       "s": 0.16,
+       "e": 0.48
+      },
+      {
+       "w": "is",
+       "s": 0.56,
+       "e": 0.72
+      },
+      {
+       "w": "locked",
+       "s": 0.8,
+       "e": 1.12
+      },
+      {
+       "w": "for",
+       "s": 1.2,
+       "e": 1.44
+      },
+      {
+       "w": "thirty",
+       "s": 1.52,
+       "e": 1.76
+      },
+      {
+       "w": "seconds.",
+       "s": 1.84,
+       "e": 2.96
+      }
+     ]
+    },
+    {
+     "text": "They approve in their wallet.",
+     "file": "audio/s5_2.mp3",
+     "start": 8.68,
+     "dur": 2.08,
+     "words": [
+      {
+       "w": "They",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "approve",
+       "s": 0.44,
+       "e": 0.72
+      },
+      {
+       "w": "in",
+       "s": 0.8,
+       "e": 0.88
+      },
+      {
+       "w": "their",
+       "s": 0.96,
+       "e": 1.04
+      },
+      {
+       "w": "wallet.",
+       "s": 1.12,
+       "e": 2.08
+      }
+     ]
+    },
+    {
+     "text": "And the seller's phone only says received once Solana confirms the money.",
+     "file": "audio/s5_3.mp3",
+     "start": 11.059999999999999,
+     "dur": 5.12,
+     "words": [
+      {
+       "w": "And",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "the",
+       "s": 0.16,
+       "e": 0.24
+      },
+      {
+       "w": "seller's",
+       "s": 0.32,
+       "e": 0.72
+      },
+      {
+       "w": "phone",
+       "s": 0.92,
+       "e": 1.12
+      },
+      {
+       "w": "only",
+       "s": 1.2,
+       "e": 1.52
+      },
+      {
+       "w": "says",
+       "s": 1.6,
+       "e": 1.84
+      },
+      {
+       "w": "received",
+       "s": 2,
+       "e": 2.88
+      },
+      {
+       "w": "once",
+       "s": 2.96,
+       "e": 3.2
+      },
+      {
+       "w": "Solana",
+       "s": 3.32,
+       "e": 3.68
+      },
+      {
+       "w": "confirms",
+       "s": 3.76,
+       "e": 4.24
+      },
+      {
+       "w": "the",
+       "s": 4.32,
+       "e": 4.4
+      },
+      {
+       "w": "money.",
+       "s": 4.76,
+       "e": 5.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 89.96,
+   "length": 11.78,
+   "sentences": [
+    {
+     "text": "The buyer pays with any token.",
+     "file": "audio/s6_0.mp3",
+     "start": 0.4,
+     "dur": 2.24,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "buyer",
+       "s": 0.32,
+       "e": 0.48
+      },
+      {
+       "w": "pays",
+       "s": 0.56,
+       "e": 0.88
+      },
+      {
+       "w": "with",
+       "s": 0.96,
+       "e": 1.2
+      },
+      {
+       "w": "any",
+       "s": 1.28,
+       "e": 1.44
+      },
+      {
+       "w": "token.",
+       "s": 1.52,
+       "e": 2.24
+      }
+     ]
+    },
+    {
+     "text": "The seller chooses what to receive: USDC, SOL, SKR, or exactly what was sent.",
+     "file": "audio/s6_1.mp3",
+     "start": 2.94,
+     "dur": 8.24,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "seller",
+       "s": 0.16,
+       "e": 0.48
+      },
+      {
+       "w": "chooses",
+       "s": 0.56,
+       "e": 1.04
+      },
+      {
+       "w": "what",
+       "s": 1.12,
+       "e": 1.28
+      },
+      {
+       "w": "to",
+       "s": 1.36,
+       "e": 1.44
+      },
+      {
+       "w": "receive:",
+       "s": 1.72,
+       "e": 2.56
+      },
+      {
+       "w": "USDC,",
+       "s": 2.72,
+       "e": 4
+      },
+      {
+       "w": "SOL,",
+       "s": 4.08,
+       "e": 5.2
+      },
+      {
+       "w": "SKR,",
+       "s": 5.28,
+       "e": 6.44
+      },
+      {
+       "w": "or",
+       "s": 6.48,
+       "e": 6.72
+      },
+      {
+       "w": "exactly",
+       "s": 6.8,
+       "e": 7.36
+      },
+      {
+       "w": "what",
+       "s": 7.44,
+       "e": 7.52
+      },
+      {
+       "w": "was",
+       "s": 7.6,
+       "e": 7.68
+      },
+      {
+       "w": "sent.",
+       "s": 7.76,
+       "e": 8.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 101.74,
+   "length": 28.36,
+   "sentences": [
+    {
+     "text": "Every sale gets a receipt with the token, the rate and a link to the chain.",
+     "file": "audio/s7_0.mp3",
+     "start": 0.4,
+     "dur": 4.72,
+     "words": [
+      {
+       "w": "Every",
+       "s": 0,
+       "e": 0.32
+      },
+      {
+       "w": "sale",
+       "s": 0.4,
+       "e": 0.72
+      },
+      {
+       "w": "gets",
+       "s": 0.8,
+       "e": 0.96
+      },
+      {
+       "w": "a",
+       "s": 1,
+       "e": 1.04
+      },
+      {
+       "w": "receipt",
+       "s": 1.28,
+       "e": 1.52
+      },
+      {
+       "w": "with",
+       "s": 1.6,
+       "e": 1.68
+      },
+      {
+       "w": "the",
+       "s": 1.72,
+       "e": 1.76
+      },
+      {
+       "w": "token,",
+       "s": 1.84,
+       "e": 2.48
+      },
+      {
+       "w": "the",
+       "s": 2.56,
+       "e": 2.64
+      },
+      {
+       "w": "rate",
+       "s": 2.72,
+       "e": 3.04
+      },
+      {
+       "w": "and",
+       "s": 3.28,
+       "e": 3.36
+      },
+      {
+       "w": "a",
+       "s": 3.4,
+       "e": 3.44
+      },
+      {
+       "w": "link",
+       "s": 3.52,
+       "e": 3.76
+      },
+      {
+       "w": "to",
+       "s": 3.84,
+       "e": 3.92
+      },
+      {
+       "w": "the",
+       "s": 3.96,
+       "e": 4
+      },
+      {
+       "w": "chain.",
+       "s": 4.08,
+       "e": 4.72
+      }
+     ]
+    },
+    {
+     "text": "The owner can refund a sale once, and only the owner can.",
+     "file": "audio/s7_1.mp3",
+     "start": 5.42,
+     "dur": 4.64,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.08
+      },
+      {
+       "w": "owner",
+       "s": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "can",
+       "s": 0.56,
+       "e": 0.72
+      },
+      {
+       "w": "refund",
+       "s": 0.8,
+       "e": 1.2
+      },
+      {
+       "w": "a",
+       "s": 1.24,
+       "e": 1.28
+      },
+      {
+       "w": "sale",
+       "s": 1.36,
+       "e": 1.6
+      },
+      {
+       "w": "once,",
+       "s": 1.76,
+       "e": 2.48
+      },
+      {
+       "w": "and",
+       "s": 2.6,
+       "e": 2.72
+      },
+      {
+       "w": "only",
+       "s": 2.88,
+       "e": 3.12
+      },
+      {
+       "w": "the",
+       "s": 3.2,
+       "e": 3.28
+      },
+      {
+       "w": "owner",
+       "s": 3.36,
+       "e": 3.6
+      },
+      {
+       "w": "can.",
+       "s": 3.68,
+       "e": 4.64
+      }
+     ]
+    },
+    {
+     "text": "Staff can take payments on their own phones, but the money always goes straight to the owner, who is notified of every sale.",
+     "file": "audio/s7_2.mp3",
+     "start": 10.36,
+     "dur": 8.16,
+     "words": [
+      {
+       "w": "Staff",
+       "s": 0,
+       "e": 0.4
+      },
+      {
+       "w": "can",
+       "s": 0.48,
+       "e": 0.56
+      },
+      {
+       "w": "take",
+       "s": 0.64,
+       "e": 0.88
+      },
+      {
+       "w": "payments",
+       "s": 1.08,
+       "e": 1.28
+      },
+      {
+       "w": "on",
+       "s": 1.36,
+       "e": 1.44
+      },
+      {
+       "w": "their",
+       "s": 1.56,
+       "e": 1.68
+      },
+      {
+       "w": "own",
+       "s": 1.76,
+       "e": 2
+      },
+      {
+       "w": "phones,",
+       "s": 2.44,
+       "e": 2.907
+      },
+      {
+       "w": "but",
+       "s": 2.933,
+       "e": 2.96
+      },
+      {
+       "w": "the",
+       "s": 3.04,
+       "e": 3.12
+      },
+      {
+       "w": "money",
+       "s": 3.32,
+       "e": 3.52
+      },
+      {
+       "w": "always",
+       "s": 3.68,
+       "e": 4
+      },
+      {
+       "w": "goes",
+       "s": 4.04,
+       "e": 4.32
+      },
+      {
+       "w": "straight",
+       "s": 4.4,
+       "e": 4.64
+      },
+      {
+       "w": "to",
+       "s": 4.68,
+       "e": 4.72
+      },
+      {
+       "w": "the",
+       "s": 4.8,
+       "e": 4.88
+      },
+      {
+       "w": "owner,",
+       "s": 4.96,
+       "e": 5.573
+      },
+      {
+       "w": "who",
+       "s": 5.627,
+       "e": 5.68
+      },
+      {
+       "w": "is",
+       "s": 5.76,
+       "e": 5.84
+      },
+      {
+       "w": "notified",
+       "s": 5.96,
+       "e": 6.48
+      },
+      {
+       "w": "of",
+       "s": 6.6,
+       "e": 6.72
+      },
+      {
+       "w": "every",
+       "s": 6.8,
+       "e": 7.12
+      },
+      {
+       "w": "sale.",
+       "s": 7.2,
+       "e": 8.24
+      }
+     ]
+    },
+    {
+     "text": "Today's sales sit in a widget on the home screen.",
+     "file": "audio/s7_3.mp3",
+     "start": 18.82,
+     "dur": 3.44,
+     "words": [
+      {
+       "w": "Today's",
+       "s": 0,
+       "e": 0.4
+      },
+      {
+       "w": "sales",
+       "s": 0.48,
+       "e": 0.88
+      },
+      {
+       "w": "sit",
+       "s": 1.04,
+       "e": 1.28
+      },
+      {
+       "w": "in",
+       "s": 1.32,
+       "e": 1.36
+      },
+      {
+       "w": "a",
+       "s": 1.44,
+       "e": 1.52
+      },
+      {
+       "w": "widget",
+       "s": 1.6,
+       "e": 2
+      },
+      {
+       "w": "on",
+       "s": 2.04,
+       "e": 2.08
+      },
+      {
+       "w": "the",
+       "s": 2.16,
+       "e": 2.24
+      },
+      {
+       "w": "home",
+       "s": 2.36,
+       "e": 2.48
+      },
+      {
+       "w": "screen.",
+       "s": 2.56,
+       "e": 3.52
+      }
+     ]
+    },
+    {
+     "text": "And on Seeker, the real SKR price and a Seeker owner badge.",
+     "file": "audio/s7_4.mp3",
+     "start": 22.56,
+     "dur": 5.2,
+     "words": [
+      {
+       "w": "And",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "on",
+       "s": 0.28,
+       "e": 0.4
+      },
+      {
+       "w": "Seeker,",
+       "s": 0.48,
+       "e": 1.16
+      },
+      {
+       "w": "the",
+       "s": 1.2,
+       "e": 1.36
+      },
+      {
+       "w": "real",
+       "s": 1.44,
+       "e": 1.76
+      },
+      {
+       "w": "SKR",
+       "s": 2,
+       "e": 2.64
+      },
+      {
+       "w": "price",
+       "s": 2.96,
+       "e": 3.28
+      },
+      {
+       "w": "and",
+       "s": 3.32,
+       "e": 3.36
+      },
+      {
+       "w": "a",
+       "s": 3.44,
+       "e": 3.6
+      },
+      {
+       "w": "Seeker",
+       "s": 3.72,
+       "e": 4
+      },
+      {
+       "w": "owner",
+       "s": 4.08,
+       "e": 4.32
+      },
+      {
+       "w": "badge.",
+       "s": 4.76,
+       "e": 5.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 130.1,
+   "length": 12.639999999999999,
+   "sentences": [
+    {
+     "text": "CoinGecko powers the prices and the liquidity checks.",
+     "file": "audio/s8_0.mp3",
+     "start": 0.4,
+     "dur": 3.6,
+     "words": [
+      {
+       "w": "CoinGecko",
+       "s": 0,
+       "e": 0.72
+      },
+      {
+       "w": "powers",
+       "s": 0.8,
+       "e": 1.2
+      },
+      {
+       "w": "the",
+       "s": 1.24,
+       "e": 1.28
+      },
+      {
+       "w": "prices",
+       "s": 1.36,
+       "e": 1.92
+      },
+      {
+       "w": "and",
+       "s": 2.08,
+       "e": 2.32
+      },
+      {
+       "w": "the",
+       "s": 2.4,
+       "e": 2.44
+      },
+      {
+       "w": "liquidity",
+       "s": 2.48,
+       "e": 2.96
+      },
+      {
+       "w": "checks.",
+       "s": 3.04,
+       "e": 3.6
+      }
+     ]
+    },
+    {
+     "text": "Solana Mobile's wallet adapter signs everything.",
+     "file": "audio/s8_1.mp3",
+     "start": 4.3,
+     "dur": 3.68,
+     "words": [
+      {
+       "w": "Solana",
+       "s": 0,
+       "e": 0.48
+      },
+      {
+       "w": "Mobile's",
+       "s": 0.56,
+       "e": 0.96
+      },
+      {
+       "w": "wallet",
+       "s": 1.04,
+       "e": 1.28
+      },
+      {
+       "w": "adapter",
+       "s": 1.36,
+       "e": 1.92
+      },
+      {
+       "w": "signs",
+       "s": 2,
+       "e": 2.48
+      },
+      {
+       "w": "everything.",
+       "s": 2.56,
+       "e": 3.76
+      }
+     ]
+    },
+    {
+     "text": "And our server checks every transaction before it signs.",
+     "file": "audio/s8_2.mp3",
+     "start": 8.28,
+     "dur": 3.76,
+     "words": [
+      {
+       "w": "And",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "our",
+       "s": 0.28,
+       "e": 0.4
+      },
+      {
+       "w": "server",
+       "s": 0.6,
+       "e": 0.8
+      },
+      {
+       "w": "checks",
+       "s": 0.88,
+       "e": 1.28
+      },
+      {
+       "w": "every",
+       "s": 1.36,
+       "e": 1.6
+      },
+      {
+       "w": "transaction",
+       "s": 2,
+       "e": 2.4
+      },
+      {
+       "w": "before",
+       "s": 2.6,
+       "e": 2.8
+      },
+      {
+       "w": "it",
+       "s": 2.88,
+       "e": 2.96
+      },
+      {
+       "w": "signs.",
+       "s": 3.04,
+       "e": 3.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "start": 142.73999999999998,
+   "length": 5.66,
+   "sentences": [
+    {
+     "text": "Till Pay.",
+     "file": "audio/s9_0.mp3",
+     "start": 0.5,
+     "dur": 0.96,
+     "words": [
+      {
+       "w": "Till",
+       "s": 0,
+       "e": 0.24
+      },
+      {
+       "w": "Pay.",
+       "s": 0.32,
+       "e": 0.96
+      }
+     ]
+    },
+    {
+     "text": "The proof lives on the seller's phone.",
+     "file": "audio/s9_1.mp3",
+     "start": 1.76,
+     "dur": 2.4,
+     "words": [
+      {
+       "w": "The",
+       "s": 0,
+       "e": 0.16
+      },
+      {
+       "w": "proof",
+       "s": 0.24,
+       "e": 0.56
+      },
+      {
+       "w": "lives",
+       "s": 0.64,
+       "e": 0.88
+      },
+      {
+       "w": "on",
+       "s": 0.96,
+       "e": 1.12
+      },
+      {
+       "w": "the",
+       "s": 1.16,
+       "e": 1.2
+      },
+      {
+       "w": "seller's",
+       "s": 1.28,
+       "e": 1.68
+      },
+      {
+       "w": "phone.",
+       "s": 1.92,
+       "e": 2.48
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.8,
+   "end": 3.16,
+   "text": "In September, a man walked into a"
+  },
+  {
+   "start": 3.16,
+   "end": 5.08,
+   "text": "jewellery shop in Muvattupuzha,"
+  },
+  {
+   "start": 5.08,
+   "end": 6.07,
+   "text": "in Kerala."
+  },
+  {
+   "start": 6.22,
+   "end": 8.290000000000001,
+   "text": "He held up his phone."
+  },
+  {
+   "start": 8.36,
+   "end": 11.07,
+   "text": "It said payment successful."
+  },
+  {
+   "start": 11.139999999999999,
+   "end": 14.02,
+   "text": "The shop owner handed over silver ornaments"
+  },
+  {
+   "start": 14.02,
+   "end": 16.97,
+   "text": "worth sixteen thousand rupees."
+  },
+  {
+   "start": 17.04,
+   "end": 19.43,
+   "text": "The money never arrived."
+  },
+  {
+   "start": 19.58,
+   "end": 21.927,
+   "text": "He only found out days later,"
+  },
+  {
+   "start": 21.927,
+   "end": 23.809999999999995,
+   "text": "when he checked his account."
+  },
+  {
+   "start": 23.88,
+   "end": 25.869999999999997,
+   "text": "And he's not alone."
+  },
+  {
+   "start": 26.02,
+   "end": 27.78,
+   "text": "Shopkeepers in India,"
+  },
+  {
+   "start": 27.78,
+   "end": 30.46,
+   "text": "Singapore and the UK have been caught"
+  },
+  {
+   "start": 30.46,
+   "end": 32.089999999999996,
+   "text": "the same way."
+  },
+  {
+   "start": 32.16,
+   "end": 35.349999999999994,
+   "text": "Because a payment screen proves nothing."
+  },
+  {
+   "start": 35.419999999999995,
+   "end": 37.17999999999999,
+   "text": "It's the buyer's screen,"
+  },
+  {
+   "start": 37.17999999999999,
+   "end": 39.489999999999995,
+   "text": "and anyone can fake it."
+  },
+  {
+   "start": 39.559999999999995,
+   "end": 41.949999999999996,
+   "text": "The problem isn't the shop."
+  },
+  {
+   "start": 42.099999999999994,
+   "end": 44.32999999999999,
+   "text": "It's where the proof lives."
+  },
+  {
+   "start": 45.39999999999999,
+   "end": 47.46999999999999,
+   "text": "So we built Till Pay."
+  },
+  {
+   "start": 47.61999999999999,
+   "end": 49.77999999999999,
+   "text": "The proof lives on the seller's own"
+  },
+  {
+   "start": 49.77999999999999,
+   "end": 50.72999999999999,
+   "text": "phone."
+  },
+  {
+   "start": 51.49999999999999,
+   "end": 53.25999999999999,
+   "text": "The seller types a price,"
+  },
+  {
+   "start": 53.25999999999999,
+   "end": 54.97999999999999,
+   "text": "in dollars, euros,"
+  },
+  {
+   "start": 54.97999999999999,
+   "end": 57.32999999999999,
+   "text": "pounds, rupees or naira."
+  },
+  {
+   "start": 57.48,
+   "end": 59.709999999999994,
+   "text": "Their phone becomes the till."
+  },
+  {
+   "start": 60.37999999999999,
+   "end": 61.77999999999999,
+   "text": "On a Seeker phone,"
+  },
+  {
+   "start": 61.77999999999999,
+   "end": 63.48999999999999,
+   "text": "the buyer just taps."
+  },
+  {
+   "start": 63.639999999999986,
+   "end": 66.47999999999999,
+   "text": "The seller's phone carries the payment request"
+  },
+  {
+   "start": 66.47999999999999,
+   "end": 68.83,
+   "text": "and the buyer's phone reads it."
+  },
+  {
+   "start": 68.89999999999999,
+   "end": 71.13999999999999,
+   "text": "A QR code and a payment link"
+  },
+  {
+   "start": 71.13999999999999,
+   "end": 72.81,
+   "text": "work as backups."
+  },
+  {
+   "start": 73.58,
+   "end": 76.22,
+   "text": "The buyer sees every token they hold,"
+  },
+  {
+   "start": 76.22,
+   "end": 78.45,
+   "text": "priced live from CoinGecko."
+  },
+  {
+   "start": 78.6,
+   "end": 81.71,
+   "text": "The price is locked for thirty seconds."
+  },
+  {
+   "start": 81.85999999999999,
+   "end": 84.08999999999999,
+   "text": "They approve in their wallet."
+  },
+  {
+   "start": 84.24,
+   "end": 87.19999999999999,
+   "text": "And the seller's phone only says received"
+  },
+  {
+   "start": 87.19999999999999,
+   "end": 89.59,
+   "text": "once Solana confirms the money."
+  },
+  {
+   "start": 90.36,
+   "end": 92.75,
+   "text": "The buyer pays with any token."
+  },
+  {
+   "start": 92.89999999999999,
+   "end": 95.61,
+   "text": "The seller chooses what to receive:"
+  },
+  {
+   "start": 95.61999999999999,
+   "end": 99.38,
+   "text": "USDC, SOL, SKR,"
+  },
+  {
+   "start": 99.38,
+   "end": 101.37,
+   "text": "or exactly what was sent."
+  },
+  {
+   "start": 102.14,
+   "end": 103.98,
+   "text": "Every sale gets a receipt with the"
+  },
+  {
+   "start": 103.98,
+   "end": 106.1,
+   "text": "token, the rate and a link to"
+  },
+  {
+   "start": 106.1,
+   "end": 107.01,
+   "text": "the chain."
+  },
+  {
+   "start": 107.16,
+   "end": 109.75999999999999,
+   "text": "The owner can refund a sale once,"
+  },
+  {
+   "start": 109.75999999999999,
+   "end": 111.95,
+   "text": "and only the owner can."
+  },
+  {
+   "start": 112.1,
+   "end": 114.25,
+   "text": "Staff can take payments on their own"
+  },
+  {
+   "start": 114.53999999999999,
+   "end": 116.78,
+   "text": "phones, but the money always goes straight"
+  },
+  {
+   "start": 116.78,
+   "end": 117.72699999999999,
+   "text": "to the owner,"
+  },
+  {
+   "start": 117.72699999999999,
+   "end": 120.49,
+   "text": "who is notified of every sale."
+  },
+  {
+   "start": 120.56,
+   "end": 122.72,
+   "text": "Today's sales sit in a widget on"
+  },
+  {
+   "start": 122.72,
+   "end": 124.23,
+   "text": "the home screen."
+  },
+  {
+   "start": 124.3,
+   "end": 125.5,
+   "text": "And on Seeker,"
+  },
+  {
+   "start": 125.5,
+   "end": 128.38,
+   "text": "the real SKR price and a Seeker"
+  },
+  {
+   "start": 128.38,
+   "end": 129.73,
+   "text": "owner badge."
+  },
+  {
+   "start": 130.5,
+   "end": 133.54,
+   "text": "CoinGecko powers the prices and the liquidity"
+  },
+  {
+   "start": 133.54,
+   "end": 134.25,
+   "text": "checks."
+  },
+  {
+   "start": 134.4,
+   "end": 138.31,
+   "text": "Solana Mobile's wallet adapter signs everything."
+  },
+  {
+   "start": 138.38,
+   "end": 141.26,
+   "text": "And our server checks every transaction before"
+  },
+  {
+   "start": 141.26,
+   "end": 142.37,
+   "text": "it signs."
+  },
+  {
+   "start": 143.23999999999998,
+   "end": 144.35,
+   "text": "Till Pay."
+  },
+  {
+   "start": 144.49999999999997,
+   "end": 147.12999999999997,
+   "text": "The proof lives on the seller's phone."
+  }
+ ],
+ "total": 148.39999999999998
+}

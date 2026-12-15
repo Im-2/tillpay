@@ -1,0 +1,20 @@
+@font-face{font-family:Inter;font-weight:400;src:url(../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(../node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+:root{--bg:#F2F2F4;--ink:#0B0B0F;--blue:#2F6FEB;--mint:#1FA866;--mute:#6B6B76}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden}
+.scene{position:absolute;inset:0;opacity:0}
+.abs{position:absolute}
+.card{background:#fff;border-radius:36px;box-shadow:0 10px 40px rgba(20,20,40,.08)}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:12px 26px;font-weight:700;font-size:30px;box-shadow:0 6px 24px rgba(20,20,40,.08)}
+.badge{position:absolute;left:50%;top:34px;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:700;font-size:30px;padding:12px 30px;border-radius:999px;letter-spacing:.2px}
+#caption{position:absolute;left:0;right:0;bottom:44px;display:flex;justify-content:center;pointer-events:none}
+#caption span{background:rgba(11,11,15,.92);color:#fff;font-weight:700;font-size:48px;line-height:1.2;padding:14px 38px;border-radius:22px;max-width:1500px;text-align:center}
+.attrib{position:absolute;left:48px;bottom:56px;font-size:26px;font-weight:600;color:var(--mute)}
+.phone{position:absolute;background:#0B0B0F;border-radius:64px;padding:14px;box-shadow:0 30px 80px rgba(20,20,40,.28)}
+.phone .screen{position:relative;width:100%;height:100%;border-radius:52px;overflow:hidden;background:#F2F2F4}
+.phone img{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:50% 50%}
+.h1{font-weight:800;letter-spacing:-1.5px}

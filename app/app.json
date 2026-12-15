@@ -2,7 +2,7 @@
   "expo": {
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#F2F2F4",
+        "backgroundColor": "#2F6FEB",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -11,6 +11,7 @@
         "android.permission.SYSTEM_ALERT_WINDOW"
       ],
       "package": "com.tillpay.app",
+      "versionCode": 2,
       "predictiveBackGestureEnabled": false,
       "intentFilters": [
         {
@@ -128,7 +129,7 @@
       ]
     ],
     "scheme": "tillpay",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "slug": "till-pay",
     "userInterfaceStyle": "light",
     "web": {

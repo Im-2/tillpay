@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/png/wordmark.png" alt="Till Pay" width="360"></p>
+
 # Till Pay
 
 **Your Android phone becomes a payment terminal.** The seller types a price. The buyer taps their phone against the seller's and pays with whatever token they hold. The seller's phone says "Five dollars received" only after Solana has confirmed the payment.
@@ -5,7 +7,7 @@
 > The customer's screen said paid. The seller's account said nothing.
 > Till Pay makes the seller's own phone the proof.
 
-Built for the Long Tail hackathon (CoinGecko × Superteam), Seeker Mobile Apps track. Runs on **Solana devnet**.
+Built for the Long Tail hackathon (CoinGecko × Superteam), Seeker Mobile Apps track. Runs on **Solana devnet**. Demo video: [`video/till-pay-demo.mp4`](video/till-pay-demo.mp4).
 
 ## The problem
 

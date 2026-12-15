@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:03,160
+In September, a man walked into a
+
+2
+00:00:03,160 --> 00:00:05,080
+jewellery shop in Muvattupuzha,
+
+3
+00:00:05,080 --> 00:00:06,070
+in Kerala.
+
+4
+00:00:06,220 --> 00:00:08,290
+He held up his phone.
+
+5
+00:00:08,360 --> 00:00:11,070
+It said payment successful.
+
+6
+00:00:11,140 --> 00:00:14,020
+The shop owner handed over silver ornaments
+
+7
+00:00:14,020 --> 00:00:16,970
+worth sixteen thousand rupees.
+
+8
+00:00:17,040 --> 00:00:19,430
+The money never arrived.
+
+9
+00:00:19,580 --> 00:00:21,927
+He only found out days later,
+
+10
+00:00:21,927 --> 00:00:23,810
+when he checked his account.
+
+11
+00:00:23,880 --> 00:00:25,870
+And he's not alone.
+
+12
+00:00:26,020 --> 00:00:27,780
+Shopkeepers in India,
+
+13
+00:00:27,780 --> 00:00:30,460
+Singapore and the UK have been caught
+
+14
+00:00:30,460 --> 00:00:32,090
+the same way.
+
+15
+00:00:32,160 --> 00:00:35,350
+Because a payment screen proves nothing.
+
+16
+00:00:35,420 --> 00:00:37,180
+It's the buyer's screen,
+
+17
+00:00:37,180 --> 00:00:39,490
+and anyone can fake it.
+
+18
+00:00:39,560 --> 00:00:41,950
+The problem isn't the shop.
+
+19
+00:00:42,100 --> 00:00:44,330
+It's where the proof lives.
+
+20
+00:00:45,400 --> 00:00:47,470
+So we built Till Pay.
+
+21
+00:00:47,620 --> 00:00:49,780
+The proof lives on the seller's own
+
+22
+00:00:49,780 --> 00:00:50,730
+phone.
+
+23
+00:00:51,500 --> 00:00:53,260
+The seller types a price,
+
+24
+00:00:53,260 --> 00:00:54,980
+in dollars, euros,
+
+25
+00:00:54,980 --> 00:00:57,330
+pounds, rupees or naira.
+
+26
+00:00:57,480 --> 00:00:59,710
+Their phone becomes the till.
+
+27
+00:01:00,380 --> 00:01:01,780
+On a Seeker phone,
+
+28
+00:01:01,780 --> 00:01:03,490
+the buyer just taps.
+
+29
+00:01:03,640 --> 00:01:06,480
+The seller's phone carries the payment request
+
+30
+00:01:06,480 --> 00:01:08,830
+and the buyer's phone reads it.
+
+31
+00:01:08,900 --> 00:01:11,140
+A QR code and a payment link
+
+32
+00:01:11,140 --> 00:01:12,810
+work as backups.
+
+33
+00:01:13,580 --> 00:01:16,220
+The buyer sees every token they hold,
+
+34
+00:01:16,220 --> 00:01:18,450
+priced live from CoinGecko.
+
+35
+00:01:18,600 --> 00:01:21,710
+The price is locked for thirty seconds.
+
+36
+00:01:21,860 --> 00:01:24,090
+They approve in their wallet.
+
+37
+00:01:24,240 --> 00:01:27,200
+And the seller's phone only says received
+
+38
+00:01:27,200 --> 00:01:29,590
+once Solana confirms the money.
+
+39
+00:01:30,360 --> 00:01:32,750
+The buyer pays with any token.
+
+40
+00:01:32,900 --> 00:01:35,610
+The seller chooses what to receive:
+
+41
+00:01:35,620 --> 00:01:39,380
+USDC, SOL, SKR,
+
+42
+00:01:39,380 --> 00:01:41,370
+or exactly what was sent.
+
+43
+00:01:42,140 --> 00:01:43,980
+Every sale gets a receipt with the
+
+44
+00:01:43,980 --> 00:01:46,100
+token, the rate and a link to
+
+45
+00:01:46,100 --> 00:01:47,010
+the chain.
+
+46
+00:01:47,160 --> 00:01:49,760
+The owner can refund a sale once,
+
+47
+00:01:49,760 --> 00:01:51,950
+and only the owner can.
+
+48
+00:01:52,100 --> 00:01:54,250
+Staff can take payments on their own
+
+49
+00:01:54,540 --> 00:01:56,780
+phones, but the money always goes straight
+
+50
+00:01:56,780 --> 00:01:57,727
+to the owner,
+
+51
+00:01:57,727 --> 00:02:00,490
+who is notified of every sale.
+
+52
+00:02:00,560 --> 00:02:02,720
+Today's sales sit in a widget on
+
+53
+00:02:02,720 --> 00:02:04,230
+the home screen.
+
+54
+00:02:04,300 --> 00:02:05,500
+And on Seeker,
+
+55
+00:02:05,500 --> 00:02:08,380
+the real SKR price and a Seeker
+
+56
+00:02:08,380 --> 00:02:09,730
+owner badge.
+
+57
+00:02:10,500 --> 00:02:13,540
+CoinGecko powers the prices and the liquidity
+
+58
+00:02:13,540 --> 00:02:14,250
+checks.
+
+59
+00:02:14,400 --> 00:02:18,310
+Solana Mobile's wallet adapter signs everything.
+
+60
+00:02:18,380 --> 00:02:21,260
+And our server checks every transaction before
+
+61
+00:02:21,260 --> 00:02:22,370
+it signs.
+
+62
+00:02:23,240 --> 00:02:24,350
+Till Pay.
+
+63
+00:02:24,500 --> 00:02:27,130
+The proof lives on the seller's phone.

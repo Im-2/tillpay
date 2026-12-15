@@ -22,6 +22,10 @@ Till Pay turns a Seeker into a till. Type a price in dollars, euros, pounds, rup
 
 Till Pay currently runs on Solana devnet with test tokens. No real funds move.
 
+## What's new (1.0.1)
+
+New Till Pay logo and app icon (adaptive and themed icons), plus the demo video.
+
 ## What's new (1.0.0)
 
 First release: tap-to-pay, live CoinGecko prices, price lock, refunds, staff phones, widget, and a redesigned light interface.
